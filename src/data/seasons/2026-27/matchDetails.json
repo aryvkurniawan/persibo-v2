@@ -414,5 +414,114 @@
     "kickoff_time": "15:30",
     "attendance": 733,
     "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "match_url": "https://www.ileague.id/result/detail/LIGA_NUSANTARA_2026-27/2026-11-30/PERSINGA_NGAWI/PERSIBO_BOJONEGORO",
+    "scraped_at": "2026-11-30",
+    "date": "30 November 2026",
+    "venue": "STADION KETONGGO NGAWI",
+    "home_team": "PERSINGA NGAWI",
+    "away_team": "PERSIBO Bojonegoro",
+    "score": "0:1",
+    "home_score": 0,
+    "away_score": 1,
+    "lineups": {
+      "home_team": {
+        "starting_xi": [
+          { "name": "MUHAMAD SURYANULLOH", "jersey_number": 34, "position": "Penjaga Gawang" },
+          { "name": "SYARFUL MUDAWAM", "jersey_number": 3, "position": "Belakang", "cards": ["yellow"] },
+          { "name": "DEJAN ALIKHA MUHAMMAD", "jersey_number": 8, "position": "Gelandang" },
+          { "name": "MOH.NASRUL ARIFIN", "jersey_number": 9, "position": "Penyerang", "substitution_minutes": [62] },
+          { "name": "IKBAL KHADAFI", "jersey_number": 13, "position": "Belakang", "substitution_minutes": [81] },
+          { "name": "BATHSYA DEWA APRILLIANO", "jersey_number": 14, "position": "Penyerang", "substitution_minutes": [81] },
+          { "name": "ZAM ZAM SOVIA AROPA", "jersey_number": 16, "position": "Gelandang" },
+          { "name": "NANDA HELVRIT SAPUTRA", "jersey_number": 19, "position": "Belakang", "captain": true },
+          { "name": "ADITYA SENTOSA", "jersey_number": 27, "position": "Gelandang" },
+          { "name": "MUCH ILHAM NOER", "jersey_number": 66, "position": "Gelandang", "substitution_minutes": [62] },
+          { "name": "MUHAMAD FIRMAN JANUARI", "jersey_number": 77, "position": "Penyerang", "substitution_minutes": [70] }
+        ],
+        "substitutes": [
+          { "name": "FAHMI IDRIS", "jersey_number": 96, "position": null },
+          { "name": "REZZA MAULANA FAHRULLAH", "jersey_number": 7, "position": null },
+          { "name": "DIMAS GALIH GUMILANG", "jersey_number": 11, "position": null, "substitution_minutes": [62] },
+          { "name": "BAGAS AGUNG UTOMO", "jersey_number": 15, "position": null },
+          { "name": "AKBAR SYAKIRA", "jersey_number": 21, "position": null, "substitution_minutes": [62] },
+          { "name": "DADAN AKBAR NUGRAHA", "jersey_number": 22, "position": null },
+          { "name": "JOHANES EDWARD SUBROTO", "jersey_number": 25, "position": null, "substitution_minutes": [81] },
+          { "name": "QOYUM NAZALUDIN MUHAMAD", "jersey_number": 57, "position": null, "substitution_minutes": [70] },
+          { "name": "ZERY ALPINDO KEMBAREN", "jersey_number": 97, "position": null, "substitution_minutes": [81] },
+          { "name": "MUHAMAD GAOSHIROWI", "jersey_number": 99, "position": null }
+        ],
+        "coach": "DINDIN WAHYUDIN"
+      },
+      "away_team": {
+        "starting_xi": [
+          { "name": "MUHAMMAD DIAZ PRIAMBODO", "jersey_number": 20, "position": "Penjaga Gawang" },
+          { "name": "CRAH EKA ANGGER ISWANTO", "jersey_number": 3, "position": "Gelandang", "captain": true, "substitution_minutes": [69] },
+          { "name": "TEGAR ANDRIE SHEVANTON", "jersey_number": 6, "position": "Belakang" },
+          { "name": "IQBAL TRI SAPUTRA", "jersey_number": 10, "position": "Penyerang", "substitution_minutes": [80] },
+          { "name": "MOCHAMAD ADITYA RANGGA SAPUTRA", "jersey_number": 13, "position": "Gelandang", "cards": ["yellow"] },
+          { "name": "MOHAMAD SYAHRIL AFRIZAL", "jersey_number": 18, "position": "Gelandang", "substitution_minutes": [80] },
+          { "name": "DIOS DOSI ARMANU", "jersey_number": 23, "position": "Belakang" },
+          { "name": "RIO PRATAMA VALENTINO", "jersey_number": 26, "position": "Belakang" },
+          { "name": "ROMEO NIZAM ABISHA", "jersey_number": 27, "position": "Penyerang", "substitution_minutes": [69] },
+          { "name": "WIRAJA ARIA FADHIL AULIA", "jersey_number": 37, "position": "Penyerang", "substitution_minutes": [60] },
+          { "name": "ADI PURNAMA S. SUAIB", "jersey_number": 58, "position": "Gelandang" }
+        ],
+        "substitutes": [
+          { "name": "FAHAD AHMAD AWAZI", "jersey_number": 59, "position": null },
+          { "name": "SEHABUDIN AHMAD", "jersey_number": 7, "position": null, "substitution_minutes": [60] },
+          { "name": "MARVIN NUGRAHA HILMANSYAH", "jersey_number": 8, "position": null, "substitution_minutes": [80] },
+          { "name": "KAKA PUTRA PRAMANA", "jersey_number": 9, "position": null },
+          { "name": "ZULKIFLI YAHYA", "jersey_number": 15, "position": null },
+          { "name": "AARON YEKTI", "jersey_number": 25, "position": null },
+          { "name": "BASAJUMP LATUCONSINA", "jersey_number": 29, "position": null, "substitution_minutes": [69] },
+          { "name": "KAFKA KHAYLA AZWA", "jersey_number": 34, "position": null, "substitution_minutes": [69], "cards": ["yellow"] },
+          { "name": "JOVAN JORDANTIAN SYAHWA MAULANA", "jersey_number": 76, "position": null },
+          { "name": "NURDIAN SYAPUTRA CHANIAGO", "jersey_number": 77, "position": null, "substitution_minutes": [80] }
+        ],
+        "coach": "I PUTU GEDE SWI SANTOSO"
+      }
+    },
+    "events": [
+      { "minute": "16'", "player": "ROMEO NIZAM ABISHA", "type": "goal", "team": "PERSIBO Bojonegoro" },
+      { "minute": "25'", "player": "MOCHAMAD ADITYA RANGGA SAPUTRA", "type": "yellow_card", "team": "PERSIBO Bojonegoro" },
+      { "minute": "60'", "player": "WIRAJA ARIA FADHIL AULIA -> SEHABUDIN AHMAD", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "62'", "player": "MUCH ILHAM NOER -> AKBAR SYAKIRA", "type": "substitution", "team": "PERSINGA NGAWI" },
+      { "minute": "62'", "player": "MOH.NASRUL ARIFIN -> DIMAS GALIH GUMILANG", "type": "substitution", "team": "PERSINGA NGAWI" },
+      { "minute": "69'", "player": "ROMEO NIZAM ABISHA -> KAFKA KHAYLA AZWA", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "69'", "player": "CRAH EKA ANGGER ISWANTO -> BASAJUMP LATUCONSINA", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "70'", "player": "MUHAMAD FIRMAN JANUARI -> QOYUM NAZALUDIN MUHAMAD", "type": "substitution", "team": "PERSINGA NGAWI" },
+      { "minute": "74'", "player": "WANURIAN SUDJANA (OFISIAL)", "type": "yellow_card", "team": "PERSINGA NGAWI" },
+      { "minute": "74'", "player": "KAFKA KHAYLA AZWA", "type": "yellow_card", "team": "PERSIBO Bojonegoro" },
+      { "minute": "80'", "player": "IQBAL TRI SAPUTRA -> NURDIAN SYAPUTRA CHANIAGO", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "80'", "player": "MOHAMAD SYAHRIL AFRIZAL -> MARVIN NUGRAHA HILMANSYAH", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "81'", "player": "IKBAL KHADAFI -> ZERY ALPINDO KEMBAREN", "type": "substitution", "team": "PERSINGA NGAWI" },
+      { "minute": "81'", "player": "BATHSYA DEWA APRILLIANO -> JOHANES EDWARD SUBROTO", "type": "substitution", "team": "PERSINGA NGAWI" },
+      { "minute": "90+3'", "player": "SYARFUL MUDAWAM", "type": "yellow_card", "team": "PERSINGA NGAWI" }
+    ],
+    "statistics": {
+      "attacks": { "home": 122, "away": 101 },
+      "dangerous_attacks": { "home": 79, "away": 63 },
+      "possession": { "home": 41, "away": 59 },
+      "shots": { "home": 14, "away": 10 },
+      "shots_on_target": { "home": 2, "away": 2 },
+      "off_target": { "home": 12, "away": 8 },
+      "corners": { "home": 7, "away": 8 },
+      "offsides": { "home": 0, "away": 0 },
+      "yellow_cards": { "home": 1, "away": 2 },
+      "red_cards": { "home": 0, "away": 0 }
+    },
+    "officials": {
+      "referee": "AGUS WALYONO",
+      "assistant_referee_1": "YUZADI",
+      "assistant_referee_2": "GUSTI RANDA",
+      "fourth_official": "ASEP ERWANSYAH",
+      "match_commissioner": "HARYONO",
+      "referee_assessor": "KUSNI"
+    },
+    "kickoff_time": "15:00",
+    "attendance": 1385,
+    "base_team": "PERSIBO Bojonegoro"
   }
 ]

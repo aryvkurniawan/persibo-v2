@@ -1,24 +1,34 @@
 {
   "players": [
     {
+      "id": "alfath",
+      "title": "AL FATHKHAN CHOIRENAN KAMIL",
+      "subtitle": " • 18 tahun • INDONESIA",
+      "description": "Pemain  PERSIBO Bojonegoro",
+      "url": "/pemain/alfath",
+      "category": "Pemain",
+      "searchText": "alfath al fathkhan choirenan kamil  indonesia 18",
+      "image": "https://assets.ileague.id/uploads/images/player/101/29/PE26095099.jpg"
+    },
+    {
       "id": "angger",
       "title": "CRAH EKA ANGGER ISWANTO",
-      "subtitle": " • 33 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "BELAKANG • 33 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/angger",
       "category": "Pemain",
-      "searchText": "angger crah eka angger iswanto  indonesia 33",
+      "searchText": "angger crah eka angger iswanto belakang indonesia 33",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE7612.jpg"
     },
     {
       "id": "didik-s",
       "title": "DIDIK SETYAWAN",
-      "subtitle": " • 27 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "BELAKANG • 27 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/didik-s",
       "category": "Pemain",
-      "searchText": "didik. s didik setyawan  indonesia 27",
-      "image": null
+      "searchText": "didik. s didik setyawan belakang indonesia 27",
+      "image": "https://assets.ileague.id/uploads/images/player/101/29/PE1619997602.jpg"
     },
     {
       "id": "shevanton",
@@ -33,21 +43,21 @@
     {
       "id": "sehabudin",
       "title": "SEHABUDIN AHMAD",
-      "subtitle": " • 33 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 33 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/sehabudin",
       "category": "Pemain",
-      "searchText": "sehabudin sehabudin ahmad  indonesia 33",
+      "searchText": "sehabudin sehabudin ahmad depan indonesia 33",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE24298263.jpg"
     },
     {
       "id": "marvin",
       "title": "MARVIN NUGRAHA HILMANSYAH",
-      "subtitle": " • 22 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 22 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/marvin",
       "category": "Pemain",
-      "searchText": "marvin marvin nugraha hilmansyah  indonesia 22",
+      "searchText": "marvin marvin nugraha hilmansyah depan indonesia 22",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE24079956.jpg"
     },
     {
@@ -63,21 +73,21 @@
     {
       "id": "iqbal",
       "title": "IQBAL TRI SAPUTRA",
-      "subtitle": " • 25 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 25 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/iqbal",
       "category": "Pemain",
-      "searchText": "iqbal iqbal tri saputra  indonesia 25",
+      "searchText": "iqbal iqbal tri saputra depan indonesia 25",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE25229604.jpg"
     },
     {
       "id": "rifaldi",
       "title": "RIFALDI BAWUO",
-      "subtitle": " • 33 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 33 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/rifaldi",
       "category": "Pemain",
-      "searchText": "rifaldi rifaldi bawuo  indonesia 33",
+      "searchText": "rifaldi rifaldi bawuo depan indonesia 33",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE1716245422.jpg"
     },
     {
@@ -93,61 +103,61 @@
     {
       "id": "rangga",
       "title": "MOCHAMAD ADITYA RANGGA SAPUTRA",
-      "subtitle": " • 22 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "BELAKANG • 22 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/rangga",
       "category": "Pemain",
-      "searchText": "rangga mochamad aditya rangga saputra  indonesia 22",
+      "searchText": "rangga mochamad aditya rangga saputra belakang indonesia 22",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE23293081.jpg"
     },
     {
       "id": "a-fernandi",
       "title": "ALDO FERNANDI",
-      "subtitle": " • 22 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "P. GAWANG • 22 tahun • INDONESIA",
+      "description": "Pemain P. GAWANG PERSIBO Bojonegoro",
       "url": "/pemain/a-fernandi",
       "category": "Pemain",
-      "searchText": "a. fernandi aldo fernandi  indonesia 22",
+      "searchText": "a. fernandi aldo fernandi p. gawang indonesia 22",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE23295942.jpg"
     },
     {
       "id": "zulkifli",
       "title": "ZULKIFLI YAHYA",
-      "subtitle": " • 21 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 21 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/zulkifli",
       "category": "Pemain",
-      "searchText": "zulkifli zulkifli yahya  indonesia 21",
+      "searchText": "zulkifli zulkifli yahya depan indonesia 21",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE24234894.jpg"
     },
     {
       "id": "msyahril",
       "title": "MOHAMAD SYAHRIL AFRIZAL",
-      "subtitle": " • 21 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "TENGAH • 21 tahun • INDONESIA",
+      "description": "Pemain TENGAH PERSIBO Bojonegoro",
       "url": "/pemain/msyahril",
       "category": "Pemain",
-      "searchText": "m.syahril mohamad syahril afrizal  indonesia 21",
+      "searchText": "m.syahril mohamad syahril afrizal tengah indonesia 21",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE23147319.jpg"
     },
     {
       "id": "revaldo",
-      "title": "REVALDO",
-      "subtitle": " • 20 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "title": "REVALDO AGUSTO",
+      "subtitle": "BELAKANG • 20 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/revaldo",
       "category": "Pemain",
-      "searchText": "revaldo revaldo  indonesia 20",
+      "searchText": "revaldo revaldo agusto belakang indonesia 20",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE22301916.jpg"
     },
     {
       "id": "diaz",
       "title": "MUHAMMAD DIAZ PRIAMBODO",
-      "subtitle": " • 27 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "P. GAWANG • 27 tahun • INDONESIA",
+      "description": "Pemain P. GAWANG PERSIBO Bojonegoro",
       "url": "/pemain/diaz",
       "category": "Pemain",
-      "searchText": "diaz muhammad diaz priambodo  indonesia 27",
+      "searchText": "diaz muhammad diaz priambodo p. gawang indonesia 27",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE1716960144.jpg"
     },
     {
@@ -163,71 +173,71 @@
     {
       "id": "aaron-y",
       "title": "AARON YEKTI",
-      "subtitle": " • 21 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 21 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/aaron-y",
       "category": "Pemain",
-      "searchText": "aaron y aaron yekti  indonesia 21",
+      "searchText": "aaron y aaron yekti depan indonesia 21",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE23093421.jpg"
     },
     {
       "id": "rio-valentino",
-      "title": "RIO VALENTINO",
-      "subtitle": " • 31 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "title": "RIO PRATAMA VALENTINO",
+      "subtitle": "BELAKANG • 31 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/rio-valentino",
       "category": "Pemain",
-      "searchText": "rio valentino rio valentino  indonesia 31",
+      "searchText": "rio valentino rio pratama valentino belakang indonesia 31",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE1616364746.jpg"
     },
     {
       "id": "romeo",
       "title": "ROMEO NIZAM ABISHA",
-      "subtitle": " • 19 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "TENGAH • 19 tahun • INDONESIA",
+      "description": "Pemain TENGAH PERSIBO Bojonegoro",
       "url": "/pemain/romeo",
       "category": "Pemain",
-      "searchText": "romeo romeo nizam abisha  indonesia 19",
+      "searchText": "romeo romeo nizam abisha tengah indonesia 19",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE21173954.jpg"
     },
     {
       "id": "j-latuconsina",
       "title": "BASAJUMP LATUCONSINA",
-      "subtitle": " • 21 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 21 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/j-latuconsina",
       "category": "Pemain",
-      "searchText": "j latuconsina basajump latuconsina  indonesia 21",
+      "searchText": "j latuconsina basajump latuconsina depan indonesia 21",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE22092662.jpg"
     },
     {
       "id": "o-chanigio",
       "title": "OCVIAN CHANIGIO",
-      "subtitle": " • 27 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "TENGAH • 27 tahun • INDONESIA",
+      "description": "Pemain TENGAH PERSIBO Bojonegoro",
       "url": "/pemain/o-chanigio",
       "category": "Pemain",
-      "searchText": "o. chanigio ocvian chanigio  indonesia 27",
+      "searchText": "o. chanigio ocvian chanigio tengah indonesia 27",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE1613612366.jpg"
     },
     {
       "id": "kafka",
       "title": "KAFKA KHAYLA AZWA",
-      "subtitle": " • 19 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "BELAKANG • 19 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/kafka",
       "category": "Pemain",
-      "searchText": "kafka kafka khayla azwa  indonesia 19",
+      "searchText": "kafka kafka khayla azwa belakang indonesia 19",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE21155111.jpg"
     },
     {
       "id": "wiraja",
       "title": "WIRAJA ARIA FADHIL AULIA",
-      "subtitle": " • 24 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 24 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/wiraja",
       "category": "Pemain",
-      "searchText": "wiraja wiraja aria fadhil aulia  indonesia 24",
+      "searchText": "wiraja wiraja aria fadhil aulia depan indonesia 24",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE24132552.jpg"
     },
     {
@@ -243,11 +253,11 @@
     {
       "id": "adi-purnama",
       "title": "ADI PURNAMA S. SUAIB",
-      "subtitle": " • 21 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "TENGAH • 21 tahun • INDONESIA",
+      "description": "Pemain TENGAH PERSIBO Bojonegoro",
       "url": "/pemain/adi-purnama",
       "category": "Pemain",
-      "searchText": "adi purnama adi purnama s. suaib  indonesia 21",
+      "searchText": "adi purnama adi purnama s. suaib tengah indonesia 21",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE22145593.jpg"
     },
     {
@@ -263,31 +273,31 @@
     {
       "id": "odhi",
       "title": "ODHI SYAH LAMUDA",
-      "subtitle": " • 19 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 19 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/odhi",
       "category": "Pemain",
-      "searchText": "odhi odhi syah lamuda  indonesia 19",
+      "searchText": "odhi odhi syah lamuda depan indonesia 19",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE23283822.jpg"
     },
     {
       "id": "jojo",
-      "title": "JOJO",
-      "subtitle": " • 20 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "title": "Jovan Jordantian Syahwa Maulana",
+      "subtitle": "BELAKANG • 20 tahun • INDONESIA",
+      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
       "url": "/pemain/jojo",
       "category": "Pemain",
-      "searchText": "jojo jojo  indonesia 20",
+      "searchText": "jojo jovan jordantian syahwa maulana belakang indonesia 20",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE24225298.jpg"
     },
     {
       "id": "putra-chaniago",
       "title": "NURDIAN SYAPUTRA CHANIAGO",
-      "subtitle": " • 28 tahun • INDONESIA",
-      "description": "Pemain  PERSIBO Bojonegoro",
+      "subtitle": "DEPAN • 28 tahun • INDONESIA",
+      "description": "Pemain DEPAN PERSIBO Bojonegoro",
       "url": "/pemain/putra-chaniago",
       "category": "Pemain",
-      "searchText": "putra chaniago nurdian syaputra chaniago  indonesia 28",
+      "searchText": "putra chaniago nurdian syaputra chaniago depan indonesia 28",
       "image": "https://assets.ileague.id/uploads/images/player/101/29/PE1714360962.jpg"
     },
     {
@@ -441,16 +451,6 @@
       "image": "https://assets.ligaindonesiabaru.com/assets/img/clubs-logos/29.png"
     },
     {
-      "id": "jovan",
-      "title": "Jovan Jordantian Syahwa Maulana",
-      "subtitle": "BELAKANG • 19 tahun • Indonesia",
-      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
-      "url": "/pemain/jovan",
-      "category": "Pemain",
-      "searchText": "jovan jovan jordantian syahwa maulana belakang indonesia 19",
-      "image": "https://assets.ligaindonesiabaru.com/assets/img/clubs-logos/29.png"
-    },
-    {
       "id": "fajar-i",
       "title": "FAJAR IHSANUDIN",
       "subtitle": "TENGAH • 21 tahun • Indonesia",
@@ -458,16 +458,6 @@
       "url": "/pemain/fajar-i",
       "category": "Pemain",
       "searchText": "fajar. i fajar ihsanudin tengah indonesia 21",
-      "image": "https://assets.ligaindonesiabaru.com/assets/img/clubs-logos/29.png"
-    },
-    {
-      "id": "rio",
-      "title": "RIO PRATAMA VALENTINO",
-      "subtitle": "BELAKANG • 30 tahun • Indonesia",
-      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
-      "url": "/pemain/rio",
-      "category": "Pemain",
-      "searchText": "rio rio pratama valentino belakang indonesia 30",
       "image": "https://assets.ligaindonesiabaru.com/assets/img/clubs-logos/29.png"
     },
     {
@@ -801,16 +791,6 @@
       "image": "/img/players/aji-restu-ginanjar.jpg"
     },
     {
-      "id": "revaldo-agusto",
-      "title": "REVALDO AGUSTO",
-      "subtitle": "BELAKANG • 20 tahun • Indonesia",
-      "description": "Pemain BELAKANG PERSIBO Bojonegoro",
-      "url": "/pemain/revaldo-agusto",
-      "category": "Pemain",
-      "searchText": "revaldo agusto revaldo agusto belakang indonesia 20",
-      "image": "/img/players/revaldo-agusto.jpg"
-    },
-    {
       "id": "israel-wamiau",
       "title": "ISRAEL WAMIAU",
       "subtitle": "BELAKANG • 32 tahun • Indonesia",
@@ -1016,57 +996,57 @@
   "matches": [
     {
       "id": "2026-11-13-persibo-bojonegoro-vs-persipa",
-      "title": "PERSIBO Bojonegoro vs PERSIPA",
-      "subtitle": "Jadwal 15:30 • 13 November 2026",
+      "title": "PERSIBO BOJONEGORO vs PERSIPA",
+      "subtitle": "0:0 • 13 November 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-11-13-persibo-bojonegoro-vs-persipa",
       "category": "Pertandingan",
-      "searchText": "persibo bojonegoro persipa letjen h. soedirman  13 november 2026",
+      "searchText": "persibo bojonegoro persipa letjen h. soedirman 0:0 13 november 2026",
       "image": null
     },
     {
       "id": "2026-11-18-persibangga-purbalin-vs-persibo-bojonegoro",
-      "title": "PERSIBANGGA PURBALINGGA vs PERSIBO Bojonegoro",
-      "subtitle": "Jadwal 15:30 • 18 November 2026",
+      "title": "PERSIBANGGA PURBALINGGA vs PERSIBO BOJONEGORO",
+      "subtitle": "2:1 • 18 November 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di TRISANJA",
       "url": "/pertandingan/2026-11-18-persibangga-purbalin-vs-persibo-bojonegoro",
       "category": "Pertandingan",
-      "searchText": "persibangga purbalingga persibo bojonegoro trisanja  18 november 2026",
+      "searchText": "persibangga purbalingga persibo bojonegoro trisanja 2:1 18 november 2026",
       "image": null
     },
     {
       "id": "2026-11-22-persibo-bojonegoro-vs-gresik-united-fc",
-      "title": "PERSIBO Bojonegoro vs Gresik United FC",
-      "subtitle": "Jadwal 15:30 • 22 November 2026",
+      "title": "PERSIBO BOJONEGORO vs GRESIK UNITED FC",
+      "subtitle": "1:1 • 22 November 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-11-22-persibo-bojonegoro-vs-gresik-united-fc",
       "category": "Pertandingan",
-      "searchText": "persibo bojonegoro gresik united fc letjen h. soedirman  22 november 2026",
+      "searchText": "persibo bojonegoro gresik united fc letjen h. soedirman 1:1 22 november 2026",
       "image": null
     },
     {
       "id": "2026-11-26-putra-sang-fajar-fc-vs-persibo-bojonegoro",
-      "title": "PUTRA SANG FAJAR FC vs PERSIBO Bojonegoro",
-      "subtitle": "Jadwal 15:30 • 26 November 2026",
+      "title": "PUTRA SANG FAJAR FC vs PERSIBO BOJONEGORO",
+      "subtitle": "1:0 • 26 November 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di GELORA SOEPRIADI",
       "url": "/pertandingan/2026-11-26-putra-sang-fajar-fc-vs-persibo-bojonegoro",
       "category": "Pertandingan",
-      "searchText": "putra sang fajar fc persibo bojonegoro gelora soepriadi  26 november 2026",
+      "searchText": "putra sang fajar fc persibo bojonegoro gelora soepriadi 1:0 26 november 2026",
       "image": null
     },
     {
       "id": "2026-11-30-persinga-ngawi-vs-persibo-bojonegoro",
-      "title": "PERSINGA NGAWI vs PERSIBO Bojonegoro",
-      "subtitle": "Jadwal 15:30 • 30 November 2026",
+      "title": "PERSINGA NGAWI vs PERSIBO BOJONEGORO",
+      "subtitle": "0:1 • 30 November 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di STADION KETONGGO NGAWI",
       "url": "/pertandingan/2026-11-30-persinga-ngawi-vs-persibo-bojonegoro",
       "category": "Pertandingan",
-      "searchText": "persinga ngawi persibo bojonegoro stadion ketonggo ngawi  30 november 2026",
+      "searchText": "persinga ngawi persibo bojonegoro stadion ketonggo ngawi 0:1 30 november 2026",
       "image": null
     },
     {
       "id": "2026-12-04-persibo-bojonegoro-vs-persiba-bantul",
-      "title": "PERSIBO Bojonegoro vs PERSIBA Bantul",
+      "title": "PERSIBO BOJONEGORO vs PERSIBA BANTUL",
       "subtitle": "Jadwal 15:30 • 4 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-12-04-persibo-bojonegoro-vs-persiba-bantul",
@@ -1076,7 +1056,7 @@
     },
     {
       "id": "2026-12-08-persibo-bojonegoro-vs-persika-karanganyar",
-      "title": "PERSIBO Bojonegoro vs PERSIKA Karanganyar",
+      "title": "PERSIBO BOJONEGORO vs PERSIKA KARANGANYAR",
       "subtitle": "Jadwal 15:30 • 8 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-12-08-persibo-bojonegoro-vs-persika-karanganyar",
@@ -1086,7 +1066,7 @@
     },
     {
       "id": "2026-12-12-gresik-united-fc-vs-persibo-bojonegoro",
-      "title": "Gresik United FC vs PERSIBO Bojonegoro",
+      "title": "GRESIK UNITED FC vs PERSIBO BOJONEGORO",
       "subtitle": "Jadwal 15:30 • 12 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di GELORA JOKO SAMUDRO",
       "url": "/pertandingan/2026-12-12-gresik-united-fc-vs-persibo-bojonegoro",
@@ -1096,7 +1076,7 @@
     },
     {
       "id": "2026-12-17-persibo-bojonegoro-vs-putra-sang-fajar-fc",
-      "title": "PERSIBO Bojonegoro vs PUTRA SANG FAJAR FC",
+      "title": "PERSIBO BOJONEGORO vs PUTRA SANG FAJAR FC",
       "subtitle": "Jadwal 15:30 • 17 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-12-17-persibo-bojonegoro-vs-putra-sang-fajar-fc",
@@ -1106,7 +1086,7 @@
     },
     {
       "id": "2026-12-20-persiba-bantul-vs-persibo-bojonegoro",
-      "title": "PERSIBA Bantul vs PERSIBO Bojonegoro",
+      "title": "PERSIBA BANTUL vs PERSIBO BOJONEGORO",
       "subtitle": "Jadwal 15:30 • 20 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di SULTAN AGUNG",
       "url": "/pertandingan/2026-12-20-persiba-bantul-vs-persibo-bojonegoro",
@@ -1116,7 +1096,7 @@
     },
     {
       "id": "2027-01-06-persibo-bojonegoro-vs-persinga-ngawi",
-      "title": "PERSIBO Bojonegoro vs PERSINGA NGAWI",
+      "title": "PERSIBO BOJONEGORO vs PERSINGA NGAWI",
       "subtitle": "Jadwal 15:30 • 6 Januari 2027",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2027-01-06-persibo-bojonegoro-vs-persinga-ngawi",
@@ -1126,7 +1106,7 @@
     },
     {
       "id": "2027-01-10-persika-karanganyar-vs-persibo-bojonegoro",
-      "title": "PERSIKA Karanganyar vs PERSIBO Bojonegoro",
+      "title": "PERSIKA KARANGANYAR vs PERSIBO BOJONEGORO",
       "subtitle": "Jadwal 15:30 • 10 Januari 2027",
       "description": "Pertandingan Liga Nusantara 2026-27 di MANAHAN",
       "url": "/pertandingan/2027-01-10-persika-karanganyar-vs-persibo-bojonegoro",
@@ -1136,7 +1116,7 @@
     },
     {
       "id": "2027-01-17-persipa-vs-persibo-bojonegoro",
-      "title": "PERSIPA vs PERSIBO Bojonegoro",
+      "title": "PERSIPA vs PERSIBO BOJONEGORO",
       "subtitle": "Jadwal 15:30 • 17 Januari 2027",
       "description": "Pertandingan Liga Nusantara 2026-27 di MOCH. SOEBROTO",
       "url": "/pertandingan/2027-01-17-persipa-vs-persibo-bojonegoro",
@@ -1146,7 +1126,7 @@
     },
     {
       "id": "2027-01-21-persibo-bojonegoro-vs-persibangga-purbalin",
-      "title": "PERSIBO Bojonegoro vs PERSIBANGGA PURBALINGGA",
+      "title": "PERSIBO BOJONEGORO vs PERSIBANGGA PURBALINGGA",
       "subtitle": "Jadwal 00:00 • 21 Januari 2027",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2027-01-21-persibo-bojonegoro-vs-persibangga-purbalin",
@@ -1157,46 +1137,6 @@
   ],
   "teams": [
     {
-      "id": "sriwijaya-fc",
-      "title": "Sriwijaya FC",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "sriwijaya fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/9.png"
-    },
-    {
-      "id": "persitara-jakarta-utara",
-      "title": "PERSITARA Jakarta Utara",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persitara jakarta utara",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png"
-    },
-    {
-      "id": "persikota-kota-tangerang",
-      "title": "PERSIKOTA Kota Tangerang",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persikota kota tangerang",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png"
-    },
-    {
-      "id": "pesik",
-      "title": "Pesik",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "pesik",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png"
-    },
-    {
       "id": "pekanbaru-fc",
       "title": "Pekanbaru FC",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1205,16 +1145,6 @@
       "category": "Tim",
       "searchText": "pekanbaru fc",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517284.png"
-    },
-    {
-      "id": "batavia-fc",
-      "title": "Batavia FC",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "batavia fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png"
     },
     {
       "id": "persekat-tegal",
@@ -1227,6 +1157,36 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851408.png"
     },
     {
+      "id": "pesik",
+      "title": "Pesik",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "pesik",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png"
+    },
+    {
+      "id": "batavia-fc",
+      "title": "Batavia FC",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "batavia fc",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png"
+    },
+    {
+      "id": "persikota-kota-tangerang",
+      "title": "PERSIKOTA Kota Tangerang",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persikota kota tangerang",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png"
+    },
+    {
       "id": "persikotas-nusantara",
       "title": "Persikotas Nusantara",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1237,64 +1197,14 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png"
     },
     {
-      "id": "persibo-bojonegoro",
-      "title": "PERSIBO Bojonegoro",
+      "id": "persitara-jakarta-utara",
+      "title": "PERSITARA Jakarta Utara",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "persibo bojonegoro",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png"
-    },
-    {
-      "id": "persiba-bantul",
-      "title": "PERSIBA Bantul",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persiba bantul",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png"
-    },
-    {
-      "id": "gresik-united-fc",
-      "title": "Gresik United FC",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "gresik united fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png"
-    },
-    {
-      "id": "persibangga",
-      "title": "Persibangga",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persibangga",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png"
-    },
-    {
-      "id": "persinga-ngawi",
-      "title": "Persinga Ngawi",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persinga ngawi",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png"
-    },
-    {
-      "id": "persika-karanganyar",
-      "title": "PERSIKA Karanganyar",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persika karanganyar",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png"
+      "searchText": "persitara jakarta utara",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png"
     },
     {
       "id": "putra-sang-fajar-fc",
@@ -1307,6 +1217,66 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png"
     },
     {
+      "id": "persika-karanganyar",
+      "title": "PERSIKA Karanganyar",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persika karanganyar",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png"
+    },
+    {
+      "id": "gresik-united-fc",
+      "title": "Gresik United FC",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "gresik united fc",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png"
+    },
+    {
+      "id": "persiba-bantul",
+      "title": "PERSIBA Bantul",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persiba bantul",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png"
+    },
+    {
+      "id": "persibo-bojonegoro",
+      "title": "PERSIBO Bojonegoro",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persibo bojonegoro",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png"
+    },
+    {
+      "id": "persinga-ngawi",
+      "title": "Persinga Ngawi",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persinga ngawi",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png"
+    },
+    {
+      "id": "persibangga",
+      "title": "Persibangga",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persibangga",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png"
+    },
+    {
       "id": "persipa",
       "title": "PERSIPA",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1315,16 +1285,6 @@
       "category": "Tim",
       "searchText": "persipa",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png"
-    },
-    {
-      "id": "persekabpas",
-      "title": "PERSEKABPAS",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persekabpas",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png"
     },
     {
       "id": "perseden-denpasar",
@@ -1337,24 +1297,24 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/246.png"
     },
     {
-      "id": "psn-ngada",
-      "title": "Psn Ngada",
+      "id": "persekabpas",
+      "title": "PERSEKABPAS",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "psn ngada",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png"
+      "searchText": "persekabpas",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png"
     },
     {
-      "id": "donggala-fc",
-      "title": "Donggala FC",
+      "id": "pasuruan-united",
+      "title": "Pasuruan United",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "donggala fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png"
+      "searchText": "pasuruan united",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png"
     },
     {
       "id": "persikutim-united",
@@ -1365,6 +1325,16 @@
       "category": "Tim",
       "searchText": "persikutim united",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png"
+    },
+    {
+      "id": "psn-ngada",
+      "title": "Psn Ngada",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "psn ngada",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png"
     },
     {
       "id": "persipani",
@@ -1387,14 +1357,14 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png"
     },
     {
-      "id": "pasuruan-united",
-      "title": "Pasuruan United",
+      "id": "donggala-fc",
+      "title": "Donggala FC",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "pasuruan united",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png"
+      "searchText": "donggala fc",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png"
     }
   ]
 }
