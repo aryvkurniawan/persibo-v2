@@ -27,8 +27,7 @@ const next = scheduled[0] ?? null;
 const completed = getCompletedFixtures(fixtures);
 const last = [...completed].sort((a, b) => (a.kickoff_iso ?? a.date).localeCompare(b.kickoff_iso ?? b.date)).pop() ?? null;
 // LastMatchCard consumes Friendly-shaped data; adapt the official fixtures to it.
-// Two most recent results stay on the homepage so the previous match does not vanish
-// the moment a new one finishes.
+// Keep every completed result in the strip, newest first.
 const toFriendly = (fixture: Fixture): Friendly => ({
   date: null,
   date_label: fixture.date,
@@ -46,7 +45,6 @@ const toFriendly = (fixture: Fixture): Friendly => ({
 });
 const recentResults = [...completed]
   .sort((a, b) => (a.kickoff_iso ?? a.date).localeCompare(b.kickoff_iso ?? b.date))
-  .slice(-2)
   .reverse()
   .map((fixture) => ({ fixture, card: toFriendly(fixture) }));
 const nextIsHome = next?.home_team.toUpperCase().includes('PERSIBO') ?? true;
