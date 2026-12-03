@@ -339,6 +339,24 @@ Menang 0-1 di Ngawi, Persibo naik ke peringkat 5 Grup B dengan 5 poin. Putra San
 
 ---
 
+## 20. Poster jadwal vs Persiba Bantul (`laga-persiba.png`)
+
+Balik ke Bojonegoro. Jumat, 4 Desember, Persibo menjamu Persiba Bantul di Stadion Letjen H. Soedirman, kick-off 15.30 WIB. Matchday 6 Grup B.
+
+Dua tim ini berdempet di tabel: sama-sama 5 poin, Persiba di peringkat 4 karena selisih gol lebih baik. Menang di sini artinya lewat dari tetangga sekaligus jeda napas di paruh musim.
+
+Persibo baru pulang membawa tiga poin dari Ngawi, pertama musim ini. Momentumnya jangan terlewat di depan publik sendiri.
+
+Tiket dan jadwal lengkap di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Jumat, 4 Desember, 15.30 WIB. Persibo vs Persiba Bantul di Soedirman. Dua tim sama-sama 5 poin, menang = naik peringkat. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
