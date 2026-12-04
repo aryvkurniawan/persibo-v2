@@ -275,6 +275,22 @@
     ]
   },
   {
+    "out": "hasil-persiba",
+    "mode": "hasil",
+    "date": "4 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PERSIBA BANTUL",
+    "venue": "Stadion Letjen H. Soedirman",
+    "md": 6,
+    "hs": "2",
+    "as": "1",
+    "scorers": [
+      { "minute": "26'", "player": "IQBAL", "team": "Persibo" },
+      { "minute": "53'", "player": "VENGKO", "team": "Persiba Bantul" },
+      { "minute": "80'", "player": "IQBAL", "team": "Persibo" }
+    ]
+  },
+  {
     "out": "hasil-putra-sang-fajar",
     "mode": "hasil",
     "date": "26 November 2026",

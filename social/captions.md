@@ -411,6 +411,24 @@ Turun minum: Persibo 1-0 Persiba Bantul. Iqbal menit 26. persibo.com
 
 ---
 
+## 24. Poster hasil akhir vs Persiba Bantul (`hasil-persiba.png`)
+
+Persibo 2-1 Persiba Bantul.
+
+Iqbal membuka skor menit 26. Venko menyamakan menit 53. Iqbal memastikan tiga poin menit 80.
+
+Tiga poin di kandang sendiri. Persibo naik ke peringkat 4 dengan 8 poin, lewat dari Persiba yang tertahan di 5 poin. Berikutnya Persika Karanganyar, 8 Desember, di Soedirman.
+
+Susunan, jalannya laga, dan klasemen lengkap ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Hasil akhir: Persibo 2-1 Persiba Bantul. Iqbal menit 26 dan 80, Venko menit 53. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
