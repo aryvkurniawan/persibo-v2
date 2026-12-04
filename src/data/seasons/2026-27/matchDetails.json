@@ -596,7 +596,18 @@
       { "minute": "53'", "player": "VENGKO", "type": "goal", "team": "PERSIBA BANTUL" },
       { "minute": "80'", "player": "IQBAL", "type": "goal", "team": "PERSIBO Bojonegoro" }
     ],
-    "statistics": {},
+    "statistics": {
+      "attacks": { "home": 79, "away": 76 },
+      "dangerous_attacks": { "home": 80, "away": 56 },
+      "possession": { "home": 55, "away": 45 },
+      "shots": { "home": 17, "away": 6 },
+      "shots_on_target": { "home": 10, "away": 4 },
+      "off_target": { "home": 7, "away": 2 },
+      "corners": { "home": 1, "away": 1 },
+      "offsides": { "home": 0, "away": 0 },
+      "yellow_cards": { "home": 2, "away": 6 },
+      "red_cards": { "home": 0, "away": 1 }
+    },
     "officials": {
       "referee": "JAYA KUSUMA",
       "assistant_referee_1": "STEVEN SASUBE",
