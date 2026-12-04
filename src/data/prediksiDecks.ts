@@ -129,7 +129,7 @@ export const decks = {
         { l: '4', r: '5', label: 'Kebobolan', pct: 44 },
       ],
       callout:
-        'Kedua tim sama-sama 5 poin dan Persiba lebih produktif (5 gol berbanding 3) — seluruhnya dicetak di laga tandang. Pasar tetap menilai Persibo tipis diunggulkan: 2,23 berbanding 2,83, dengan over 2,5 gol di 1,87.',
+        'Kedua tim sama-sama 5 poin dan Persiba lebih produktif (5 gol berbanding 3), tetapi seluruhnya dicetak di laga tandang. Di tiga laga kandangnya sendiri, Persiba belum pernah mencetak gol.',
     },
     keys: {
       kicker: 'Supaya menang',
