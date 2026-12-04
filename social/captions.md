@@ -395,6 +395,22 @@ Sehabudin balik ke XI, Wiraja tak masuk daftar. Persibo vs Persiba Bantul, Jumat
 
 ---
 
+## 23. Poster hasil babak 1 vs Persiba Bantul (`hasil-persiba-babak1.png`)
+
+Babak pertama selesai: Persibo 1-0 Persiba Bantul.
+
+Iqbal mencetak gol menit 26. Skor tidak berubah sampai turun minum.
+
+Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 6 Grup B. Jalannya pertandingan dan klasemen ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Turun minum: Persibo 1-0 Persiba Bantul. Iqbal menit 26. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
