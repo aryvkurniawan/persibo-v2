@@ -129,27 +129,27 @@ export const decks = {
         { l: '4', r: '5', label: 'Kebobolan', pct: 44 },
       ],
       callout:
-        'Kedua tim sama-sama 5 poin dan Persiba lebih produktif (5 gol berbanding 3), tetapi seluruhnya dicetak di laga tandang. Di tiga laga kandangnya sendiri, Persiba belum pernah mencetak gol.',
+        'Kedua tim sama-sama 5 poin dan sama-sama baru sekali menang. Persiba ada di atas hanya karena selisih gol: 0 berbanding -1.',
     },
     keys: {
-      kicker: 'Tiga hal yang menentukan',
+      kicker: 'Supaya menang',
       heading: 'Kunci pertandingan',
       items: [
         {
-          title: 'Dua kemenangan bertemu',
-          body: 'Persibo pulang membawa tiga poin dari Ngawi, Persiba baru menang 3-1 di Persibangga. Tidak ada tim yang datang terpuruk.',
+          title: 'Tiga poin pertama di kandang',
+          body: 'Persibo belum menang di kandang musim ini: 0-0 lawan Persipa, 1-1 lawan Gresik United. Dua laga, dua seri.',
         },
         {
-          title: 'Gol kedua harus datang',
-          body: 'Persibo belum pernah mencetak dua gol dalam satu laga musim ini. Persiba kebobolan lima gol dalam lima laga. Kalau prediksi 2-1 mau terjadi, rekor itu harus pecah sore ini.',
+          title: 'Tambah gol kedua',
+          body: 'Persibo baru mencetak tiga gol dalam lima laga dan belum pernah dua gol dalam satu pertandingan. Persiba kebobolan lima gol; satu gol belum cukup untuk memastikan menang.',
         },
         {
-          title: 'Sepuluh menit terakhir',
-          body: 'Persibo kebobolan di menit 88 lawan Gresik United dan menit 90+4 lawan Persibangga. Persiba dua kali unggul di Persipa, dua kali dikejar. Wajar kalau laga ini baru ditentukan menjelang peluit akhir.',
+          title: 'Jaga transisi Persiba',
+          body: 'Lima gol Persiba musim ini semuanya lahir di laga tandang, termasuk menang 3-1 di Persibangga. Saat Persibo menyerang, ruang di belakang harus dijaga.',
         },
       ],
       riskLabel: 'Risikonya',
-      risk: 'Kalau seri, posisi Persibo tidak bergerak: tetap kelima, tetap di bawah Persiba di klasemen.',
+      risk: 'Dua dari empat gol kebobolan Persibo lahir setelah menit 85: menit 88 lawan Gresik United dan menit 90+4 lawan Persibangga. Kalau seri, Persibo tetap di bawah Persiba di klasemen.',
     },
   },
 } as const;
