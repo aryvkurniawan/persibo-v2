@@ -102,6 +102,56 @@ export const decks = {
       risk: 'Persibo kebobolan di menit 88 dan 90+4. Fokus sampai peluit akhir tetap wajib.',
     },
   },
+  bantul: {
+    title: 'Poster prediksi Persibo vs Persiba Bantul | PERSIBO',
+    kicker: 'Matchday 6 · Jumat',
+    day: '4',
+    month: 'Des',
+    year: '2026',
+    time: '15.30',
+    venue: 'Letjen H. Soedirman',
+    home: { name: 'Persibo', logo: '/logo.png' },
+    away: { name: 'Persiba', logo: '/img/teams/persiba-bantul.png' },
+    side: 'Kandang',
+    score: '2 : 1',
+    verdict: 'Persibo menang',
+    alt: 'Tiga poin untuk naik dari peringkat 5',
+    note: 'Analisis berdasarkan lima laga pertama, bukan hasil pertandingan',
+    stats: {
+      kicker: 'Lima laga pertama',
+      heading: 'Perbandingan',
+      left: 'Persibo',
+      right: 'Persiba',
+      rows: [
+        { l: '5', r: '5', label: 'Poin', pct: 50 },
+        { l: '1', r: '1', label: 'Kemenangan', pct: 50 },
+        { l: '3', r: '5', label: 'Gol', pct: 38 },
+        { l: '4', r: '5', label: 'Kebobolan', pct: 44 },
+      ],
+      callout:
+        'Kedua tim sama-sama 5 poin dan Persiba lebih produktif (5 gol berbanding 3) — seluruhnya dicetak di laga tandang. Pasar tetap menilai Persibo tipis diunggulkan: 2,23 berbanding 2,83, dengan over 2,5 gol di 1,87.',
+    },
+    keys: {
+      kicker: 'Supaya menang',
+      heading: 'Kunci kemenangan',
+      items: [
+        {
+          title: 'Ulahi momentum Ngawi',
+          body: 'Menang 0-1 di Ngawi adalah poin penuh tandang pertama musim ini. Jaga ritme itu di depan publik sendiri.',
+        },
+        {
+          title: 'Cetak lebih dari satu gol',
+          body: 'Persibo belum pernah mencetak dua gol dalam satu laga. Persiba kebobolan lima gol dalam lima laga; satu gol belum tentu cukup untuk menang.',
+        },
+        {
+          title: 'Waspadai tandang Persiba',
+          body: 'Semua gol Persiba musim ini lahir di laga tandang (5 gol dari 2 laga), termasuk menang 3-1 di Persibangga pekan lalu. Jangan beri ruang di transisi cepat Reyki Fariz dan Sandi Samosir.',
+        },
+      ],
+      riskLabel: 'Risikonya',
+      risk: 'Persiba belum pernah mencetak gol di tiga laga kandangnya, tetapi tetap waspada: dua kali unggul di Persipa lalu dua kali dikejar — lawan yang kehilangan fokus setelah mencetak gol. Kalau seri, posisi Persibo tidak berubah.',
+    },
+  },
 } as const;
 
 export type DeckSlug = keyof typeof decks;

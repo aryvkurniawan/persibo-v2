@@ -357,6 +357,26 @@ Jumat, 4 Desember, 15.30 WIB. Persibo vs Persiba Bantul di Soedirman. Dua tim sa
 
 ---
 
+## 21. Poster prediksi vs Persiba Bantul (`prediksi-bantul-1/2/3.png`)
+
+Prediksi kami: Persibo menang 2-1. Jumat, 4 Desember, 15.30 WIB di Stadion Letjen H. Soedirman, Matchday 6 Grup B.
+
+Angkanya berimbang. Sama-sama 5 poin, sama-sama baru sekali menang. Bedanya di detail: seluruh 5 gol Persiba musim ini lahir di laga tandang. Di tiga laga kandangnya sendiri, mereka belum pernah mencetak gol. Persibo justru baru pulang membawa tiga poin dari Ngawi.
+
+Satu hal perlu diwaspadai. Persiba menang 3-1 di Persibangga pekan lalu lewat transisi cepat, dan Persibo sendiri dua kali kebobolan di menit akhir musim ini, menit 88 lawan Gresik United dan menit 90+4 lawan Persibangga. Fokus sampai peluit akhir wajib.
+
+Kalau seri, posisi Persibo tidak bergerak. Kalau menang, kita lewat dari Persiba di tabel.
+
+Analisis berdasarkan lima laga pertama, bukan hasil pertandingan. Jadwal dan klasemen lengkap di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Prediksi MD6: Persibo 2-1 Persiba Bantul. Jumat 4 Des, 15.30 WIB di Soedirman. Sama-sama 5 poin, menang berarti lewat dari tetangga. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.

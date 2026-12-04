@@ -4,10 +4,16 @@
 //   npm run sosmed -- laga-persipa # one job by name
 //
 // Uses your installed Chrome (channel: 'chrome'); no browser download.
-import { chromium } from 'playwright-core';
+// Android/Termux: playwright-core rejects process.platform 'android' and can't
+// detect the distro. Env MUST be set before importing playwright-core.
+if (process.platform === 'android') {
+  process.env.PLAYWRIGHT_BROWSERS_PATH ??= '/tmp/pw';
+  process.env.PLAYWRIGHT_HOST_PLATFORM_OVERRIDE ??= 'debian13-arm64';
+}
+const { chromium } = await import('playwright-core');
 import { spawn } from 'child_process';
 import { mkdir, readFile } from 'fs/promises';
-import { join } from 'path';
+import { join, dirname } from 'path';
 
 const PORT = 4321;
 const BASE = process.env.SOSMED_BASE ?? `http://localhost:${PORT}`;
@@ -53,7 +59,13 @@ async function waitForServer(timeoutMs = 90_000) {
 }
 
 await mkdir(OUT_DIR, { recursive: true });
-const browser = await chromium.launch({ channel: 'chrome', headless: true });
+// Termux chromium lives at $PREFIX/bin/chromium-browser; process.execPath's
+// dirname is $PREFIX/bin inside Termux's node.
+const executablePath =
+  process.env.CHROME_BIN ?? (process.platform === 'android' ? join(dirname(process.execPath), 'chromium-browser') : undefined);
+const browser = await chromium.launch(
+  executablePath ? { executablePath, headless: true } : { channel: 'chrome', headless: true },
+);
 
 try {
   await waitForServer();

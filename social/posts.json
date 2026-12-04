@@ -58,6 +58,21 @@
     "selector": "#slide-3"
   },
   {
+    "out": "prediksi-bantul-1",
+    "url": "/sosmed/prediksi/bantul",
+    "selector": "#slide-1"
+  },
+  {
+    "out": "prediksi-bantul-2",
+    "url": "/sosmed/prediksi/bantul",
+    "selector": "#slide-2"
+  },
+  {
+    "out": "prediksi-bantul-3",
+    "url": "/sosmed/prediksi/bantul",
+    "selector": "#slide-3"
+  },
+  {
     "out": "lineup-persipa",
     "mode": "lineup",
     "date": "13 November 2026",
