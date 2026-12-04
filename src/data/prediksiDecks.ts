@@ -132,24 +132,24 @@ export const decks = {
         'Kedua tim sama-sama 5 poin dan Persiba lebih produktif (5 gol berbanding 3), tetapi seluruhnya dicetak di laga tandang. Di tiga laga kandangnya sendiri, Persiba belum pernah mencetak gol.',
     },
     keys: {
-      kicker: 'Supaya menang',
-      heading: 'Kunci kemenangan',
+      kicker: 'Tiga hal yang menentukan',
+      heading: 'Kunci pertandingan',
       items: [
         {
-          title: 'Ulahi momentum Ngawi',
-          body: 'Menang 0-1 di Ngawi adalah poin penuh tandang pertama musim ini. Jaga ritme itu di depan publik sendiri.',
+          title: 'Dua kemenangan bertemu',
+          body: 'Persibo pulang membawa tiga poin dari Ngawi, Persiba baru menang 3-1 di Persibangga. Tidak ada tim yang datang terpuruk.',
         },
         {
-          title: 'Cetak lebih dari satu gol',
-          body: 'Persibo belum pernah mencetak dua gol dalam satu laga. Persiba kebobolan lima gol dalam lima laga; satu gol belum tentu cukup untuk menang.',
+          title: 'Gol kedua harus datang',
+          body: 'Persibo belum pernah mencetak dua gol dalam satu laga musim ini. Persiba kebobolan lima gol dalam lima laga. Kalau prediksi 2-1 mau terjadi, rekor itu harus pecah sore ini.',
         },
         {
-          title: 'Waspadai tandang Persiba',
-          body: 'Semua gol Persiba musim ini lahir di laga tandang (5 gol dari 2 laga), termasuk menang 3-1 di Persibangga pekan lalu. Jangan beri ruang di transisi cepat Reyki Fariz dan Sandi Samosir.',
+          title: 'Sepuluh menit terakhir',
+          body: 'Persibo kebobolan di menit 88 lawan Gresik United dan menit 90+4 lawan Persibangga. Persiba dua kali unggul di Persipa, dua kali dikejar. Wajar kalau laga ini baru ditentukan menjelang peluit akhir.',
         },
       ],
       riskLabel: 'Risikonya',
-      risk: 'Persiba belum pernah mencetak gol di tiga laga kandangnya, tetapi tetap waspada: dua kali unggul di Persipa lalu dua kali dikejar — lawan yang kehilangan fokus setelah mencetak gol. Kalau seri, posisi Persibo tidak berubah.',
+      risk: 'Kalau seri, posisi Persibo tidak bergerak: tetap kelima, tetap di bawah Persiba di klasemen.',
     },
   },
 } as const;
