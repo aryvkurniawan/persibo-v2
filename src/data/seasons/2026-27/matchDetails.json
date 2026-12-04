@@ -523,5 +523,86 @@
     "kickoff_time": "15:00",
     "attendance": 1385,
     "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "match_url": "https://www.ileague.id/result/detail/LIGA_NUSANTARA_2026-27/2026-12-04/PERSIBO_BOJONEGORO/PERSIBA_BANTUL",
+    "scraped_at": "2026-12-04",
+    "date": "4 Desember 2026",
+    "venue": "LETJEN H. SOEDIRMAN",
+    "home_team": "PERSIBO Bojonegoro",
+    "away_team": "PERSIBA BANTUL",
+    "score": "",
+    "home_score": 0,
+    "away_score": 0,
+    "lineups": {
+      "home_team": {
+        "starting_xi": [
+          { "name": "DIAZ", "jersey_number": 20, "position": "Penjaga Gawang" },
+          { "name": "ANGGER", "jersey_number": 3, "position": "Belakang", "captain": true },
+          { "name": "SHEVANTON", "jersey_number": 6, "position": "Belakang" },
+          { "name": "SEHABUDIN", "jersey_number": 7, "position": "Penyerang" },
+          { "name": "IQBAL", "jersey_number": 10, "position": "Penyerang" },
+          { "name": "RANGGA", "jersey_number": 13, "position": "Belakang" },
+          { "name": "M.SYAHRIL", "jersey_number": 18, "position": "Gelandang" },
+          { "name": "DIOS D. A", "jersey_number": 23, "position": "Gelandang" },
+          { "name": "RIO VALENTINO", "jersey_number": 26, "position": "Belakang" },
+          { "name": "ROMEO", "jersey_number": 27, "position": "Penyerang" },
+          { "name": "ADI PURNAMA", "jersey_number": 58, "position": "Gelandang" }
+        ],
+        "substitutes": [
+          { "name": "A. FERNANDI", "jersey_number": 14, "position": null },
+          { "name": "MARVIN", "jersey_number": 8, "position": null },
+          { "name": "KAKA", "jersey_number": 9, "position": null },
+          { "name": "RIFALDI", "jersey_number": 11, "position": null },
+          { "name": "FUAD", "jersey_number": 12, "position": null },
+          { "name": "AARON Y", "jersey_number": 25, "position": null },
+          { "name": "J LATUCONSINA", "jersey_number": 29, "position": null },
+          { "name": "KAFKA", "jersey_number": 34, "position": null },
+          { "name": "JOJO", "jersey_number": 76, "position": null },
+          { "name": "PUTRA CHANIAGO", "jersey_number": 77, "position": null }
+        ],
+        "coach": "I Putu Gede Swi Santoso"
+      },
+      "away_team": {
+        "starting_xi": [
+          { "name": "MOHAMMAD FEBRYANSYAH REFYAN SANUSI", "jersey_number": 20, "position": "Penjaga Gawang" },
+          { "name": "AIDUN SASTRA UTAMI", "jersey_number": 8, "position": "Gelandang" },
+          { "name": "REYKI FARIZ RAMADHAN", "jersey_number": 10, "position": "Gelandang" },
+          { "name": "LORENZO GOMES DE OLIVIERA", "jersey_number": 12, "position": "Belakang" },
+          { "name": "FACHRIZAL AHNAF MAULANA", "jersey_number": 16, "position": "Belakang", "captain": true },
+          { "name": "RISKY DWIYAN APRILYANTO", "jersey_number": 17, "position": "Gelandang" },
+          { "name": "MUHAMMAD AULIA WIRAWAN", "jersey_number": 18, "position": "Belakang" },
+          { "name": "JOSEPH ALEXANDER KURNIAWAN", "jersey_number": 33, "position": "Belakang" },
+          { "name": "SANDI ARTA SAMOSIR", "jersey_number": 77, "position": "Penyerang" },
+          { "name": "ELVATEEH VARESIA AKHADA", "jersey_number": 86, "position": "Penyerang" },
+          { "name": "AHMAD RIFAL", "jersey_number": 87, "position": "Belakang" }
+        ],
+        "substitutes": [
+          { "name": "YOGI HERMAWAN", "jersey_number": 81, "position": null },
+          { "name": "MIFTHAHUL ULUMIL ULYA", "jersey_number": 6, "position": null },
+          { "name": "ALDITO DAFFA QUARISMA", "jersey_number": 11, "position": null },
+          { "name": "MUH ARSIL ANAS", "jersey_number": 14, "position": null },
+          { "name": "VENGKO ARMEDYA", "jersey_number": 19, "position": null },
+          { "name": "MUH TIRTO WICAKSONO", "jersey_number": 24, "position": null },
+          { "name": "RIAN RAMADAN", "jersey_number": 29, "position": null },
+          { "name": "VICTORY NANUNG RENDRASYAH", "jersey_number": 54, "position": null },
+          { "name": "MUHAMMAD IQBAL DALIMUNTHE", "jersey_number": 73, "position": null },
+          { "name": "RAKHA ZULHILMI FASYIR", "jersey_number": 98, "position": null }
+        ],
+        "coach": "SUSANTO"
+      }
+    },
+    "events": [],
+    "statistics": {},
+    "officials": {
+      "referee": "JAYA KUSUMA",
+      "assistant_referee_1": "STEVEN SASUBE",
+      "assistant_referee_2": "DODI SURYADI",
+      "fourth_official": "DONAS PUTRA DAMAINA",
+      "match_commissioner": "MARTI SUGIYANI",
+      "referee_assessor": "ALIL RINENGGO"
+    },
+    "kickoff_time": "15:30",
+    "base_team": "PERSIBO Bojonegoro"
   }
 ]

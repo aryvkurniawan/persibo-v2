@@ -224,6 +224,42 @@
     ]
   },
   {
+    "out": "lineup-persiba",
+    "mode": "lineup",
+    "date": "4 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PERSIBA BANTUL",
+    "venue": "Stadion Letjen H. Soedirman",
+    "md": 6,
+    "formation": "4-3-3",
+    "coach": "I Putu Gede Swi Santoso",
+    "xi": [
+      { "no": 20, "name": "Diaz", "pos": "KIP" },
+      { "no": 3, "name": "Angger (C)", "pos": "BEK" },
+      { "no": 6, "name": "Shevanton", "pos": "BEK" },
+      { "no": 13, "name": "Rangga", "pos": "BEK" },
+      { "no": 26, "name": "Rio Valentino", "pos": "BEK" },
+      { "no": 18, "name": "M. Syahril", "pos": "GEL" },
+      { "no": 23, "name": "Dios D. A", "pos": "GEL" },
+      { "no": 58, "name": "Adi Purnama", "pos": "GEL" },
+      { "no": 7, "name": "Sehabudin", "pos": "PEN" },
+      { "no": 10, "name": "Iqbal", "pos": "PEN" },
+      { "no": 27, "name": "Romeo", "pos": "PEN" }
+    ],
+    "subs": [
+      { "no": 14, "name": "A. Fernandi" },
+      { "no": 8, "name": "Marvin" },
+      { "no": 9, "name": "Kaka" },
+      { "no": 11, "name": "Rifaldi" },
+      { "no": 12, "name": "Fuad" },
+      { "no": 25, "name": "Aaron Y" },
+      { "no": 29, "name": "J. Latuconsina" },
+      { "no": 34, "name": "Kafka" },
+      { "no": 76, "name": "Jojo" },
+      { "no": 77, "name": "Putra Chaniago" }
+    ]
+  },
+  {
     "out": "hasil-putra-sang-fajar",
     "mode": "hasil",
     "date": "26 November 2026",
