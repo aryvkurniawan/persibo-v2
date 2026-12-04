@@ -377,6 +377,24 @@ Prediksi MD6: Persibo 2-1 Persiba Bantul. Jumat 4 Des, 15.30 WIB di Soedirman. S
 
 ---
 
+## 22. Poster lineup kandang Persiba Bantul (`lineup-persiba.png`)
+
+Sehabudin balik ke XI.
+
+Di Ngawi dia masuk menit 60, sekarang main dari awal. Wiraja yang turun sejak menit pertama pekan lalu tidak masuk daftar 21. Formasi tetap 4-3-3, ban kapten di lengan Angger, Diaz di bawah mistar.
+
+Jumat, 4 Desember, Persibo menjamu Persiba Bantul di Stadion Letjen H. Soedirman, kick-off 15.30 WIB. Matchday 6 Grup B, dua tim sama-sama 5 poin.
+
+Susunan lengkap dan perangkat laga ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Sehabudin balik ke XI, Wiraja tak masuk daftar. Persibo vs Persiba Bantul, Jumat 4 Desember, 15.30 WIB di Soedirman. Sama-sama 5 poin. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
