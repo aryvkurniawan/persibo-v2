@@ -573,7 +573,7 @@
           { "name": "MUHAMMAD AULIA WIRAWAN", "jersey_number": 18, "position": "Belakang", "cards": ["yellow"] },
           { "name": "JOSEPH ALEXANDER KURNIAWAN", "jersey_number": 33, "position": "Belakang" },
           { "name": "SANDI ARTA SAMOSIR", "jersey_number": 77, "position": "Penyerang", "substitution_minutes": [89] },
-          { "name": "ELVATEEH VARESIA AKHADA", "jersey_number": 86, "position": "Penyerang", "cards": ["yellow"], "substitution_minutes": [33] },
+          { "name": "ELVATEEH VARESIA AKHADA", "jersey_number": 86, "position": "Penyerang", "substitution_minutes": [33] },
           { "name": "AHMAD RIFAL", "jersey_number": 87, "position": "Belakang", "substitution_minutes": [77] }
         ],
         "substitutes": [
@@ -593,7 +593,6 @@
     },
     "events": [
       { "minute": "26'", "player": "IQBAL TRI SAPUTRA", "type": "goal", "team": "PERSIBO Bojonegoro" },
-      { "minute": "33'", "player": "ELVATEEH VARESIA AKHADA", "type": "yellow_card", "team": "PERSIBA BANTUL" },
       { "minute": "33'", "player": "ELVATEEH VARESIA AKHADA -> ALDITO DAFFA QUARISMA", "type": "substitution", "team": "PERSIBA BANTUL" },
       { "minute": "39'", "player": "LORENZO GOMES DE OLIVIERA", "type": "yellow_card", "team": "PERSIBA BANTUL" },
       { "minute": "45'", "player": "FACHRIZAL AHNAF MAULANA", "type": "yellow_card", "team": "PERSIBA BANTUL" },
@@ -624,7 +623,7 @@
       "off_target": { "home": 7, "away": 2 },
       "corners": { "home": 1, "away": 1 },
       "offsides": { "home": 0, "away": 0 },
-      "yellow_cards": { "home": 2, "away": 6 },
+      "yellow_cards": { "home": 2, "away": 5 },
       "red_cards": { "home": 0, "away": 1 }
     },
     "officials": {
