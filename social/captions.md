@@ -323,19 +323,19 @@ Hasil akhir: Putra Sang Fajar 1-0 Persibo. Gol KOMAR menit 50. Persibo belum men
 
 ## 19. Poster klasemen Grup B (`klasemen-grup-b.png`)
 
-Kemenangan pertama musim ini, dan Persibo naik satu peringkat.
+Persibo naik ke peringkat 4.
 
-Menang 0-1 di Ngawi lewat gol Romeo Nizam Abisha menit 16. Dari lima laga, Persibo mengumpulkan 5 poin dan sekarang di peringkat 5 Grup B.
+Menang 2-1 atas Persiba Bantul di kandang, Persibo kini punya 8 poin dari 6 laga. Persiba tertahan di 5 poin dan turun ke peringkat 7.
 
-Putra Sang Fajar tetap di puncak dengan 13 poin. Persika Karanganyar 11, Gresik United 9. Persinga Ngawi turun ke peringkat 6 dengan 4 poin, disusul Persibangga dan Persipa.
+Puncak masih Putra Sang Fajar dengan 13 poin. Gresik United naik ke peringkat 2 dengan 12 poin, Persika Karanganyar 11 di peringkat 3. Persibangga 7, Persinga Ngawi 5, Persipa 3.
 
-Berikutnya Persibo menjamu Persiba Bantul, Jumat 4 Desember, kick-off 15.30 WIB di Stadion Letjen H. Soedirman. Klasemen lengkap tiap hari di persibo.com.
+Berikutnya Persibo menjamu Persika Karanganyar, Selasa 8 Desember, kick-off 15.30 WIB di Stadion Letjen H. Soedirman. Klasemen lengkap tiap hari di persibo.com.
 
 #Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
 
 ### Versi pendek (story / X)
 
-Menang 0-1 di Ngawi, Persibo naik ke peringkat 5 Grup B dengan 5 poin. Putra Sang Fajar memimpin dengan 13 poin. Berikutnya Persiba Bantul, 4 Desember, 15.30 WIB. persibo.com
+Persibo 2-1 Persiba Bantul. Persibo peringkat 4 dengan 8 poin dari 6 laga, Putra Sang Fajar memimpin 13. Berikutnya Persika Karanganyar, 8 Desember. persibo.com
 
 ---
 
