@@ -152,6 +152,56 @@ export const decks = {
       risk: 'Dua dari empat gol kebobolan Persibo lahir setelah menit 85: menit 88 lawan Gresik United dan menit 90+4 lawan Persibangga. Kalau seri, Persibo tetap di bawah Persiba di klasemen.',
     },
   },
+  persika: {
+    title: 'Poster prediksi Persibo vs Persika Karanganyar | PERSIBO',
+    kicker: 'Matchday 7 · Selasa',
+    day: '8',
+    month: 'Des',
+    year: '2026',
+    time: '15.30',
+    venue: 'Letjen H. Soedirman',
+    home: { name: 'Persibo', logo: '/logo.png' },
+    away: { name: 'Persika', logo: '/img/teams/persika-karanganyar.png' },
+    side: 'Kandang',
+    score: '1 : 1',
+    verdict: 'Poin dibagi',
+    alt: '',
+    note: 'Analisis berdasarkan enam laga pertama, bukan hasil pertandingan',
+    stats: {
+      kicker: 'Kandang vs tandang',
+      heading: 'Perbandingan',
+      left: 'Persibo',
+      right: 'Persika',
+      rows: [
+        { l: '5', r: '4', label: 'Poin', pct: 56 },
+        { l: '1', r: '1', label: 'Kemenangan', pct: 50 },
+        { l: '3', r: '4', label: 'Gol', pct: 43 },
+        { l: '2', r: '4', label: 'Kebobolan', pct: 33 },
+      ],
+      callout:
+        'Persika cuma kebobolan satu gol di Manahan, tetapi di laga tandang sudah kemasukan empat. Persibo di kandang belum kalah: menang sekali, seri dua kali.',
+    },
+    keys: {
+      kicker: 'Bacaan angka',
+      heading: 'Tiga catatan',
+      items: [
+        {
+          title: 'Persika bocor di tandang',
+          body: 'Empat dari lima kebobolan Persika terjadi di laga tandang: 1-1 di Gresik, 1-0 di Persiba, 2-3 di Persibangga. Di Manahan, tiga laga, satu kebobolan.',
+        },
+        {
+          title: 'Tiga dari lima gol Persibo',
+          body: 'Semuanya dicetak Iqbal Tri Saputra. Dua di antaranya di kandang, menit 26 dan 80 lawan Persiba Bantul.',
+        },
+        {
+          title: 'Menit 85 ke atas',
+          body: 'Dua dari lima kebobolan Persibo terjadi setelah menit 85: menit 88 lawan Gresik United dan menit 90+4 lawan Persibangga.',
+        },
+      ],
+      riskLabel: 'Risikonya',
+      risk: 'Persika sudah menang tandang di Persiba Bantul dan menahan Gresik 1-1. Bermain di Soedirman belum tentu membawa tiga poin.',
+    },
+  },
 } as const;
 
 export type DeckSlug = keyof typeof decks;

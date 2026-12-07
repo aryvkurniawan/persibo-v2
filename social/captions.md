@@ -429,6 +429,46 @@ Hasil akhir: Persibo 2-1 Persiba Bantul. Iqbal menit 26 dan 80, Venko menit 54. 
 
 ---
 
+## 25. Poster jadwal vs Persika Karanganyar (`laga-persika.png`)
+
+Peringkat tiga datang ke Bojonegoro. Selisihnya tiga poin.
+
+Selasa, 8 Desember, Persibo menjamu Persika Karanganyar di Stadion Letjen H. Soedirman. Kick-off 15.30 WIB, Matchday 7 Grup B.
+
+Persika cuma kalah sekali dari enam laga dan kebobolan lima gol. Persibo baru menang 2-1 atas Persiba Bantul. Menang bikin poin sama, 11; selisih gol yang menentukan siapa di atas.
+
+Kasih tekanan dari tribun. Jadwal dan klasemen tiap hari di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Selasa, 8 Desember, 15.30 WIB. Persibo vs Persika Karanganyar di Soedirman, Matchday 7. Selisih tiga poin di tabel. Menang bikin poin sama, 11. persibo.com
+
+---
+
+## 26. Carousel prediksi Persibo vs Persika Karanganyar (`prediksi-persika-1.png` ... `prediksi-persika-3.png`)
+
+Tiga slide, urutannya jangan diacak: prediksi skor, perbandingan kandang lawan tandang, kunci pertandingan.
+
+Persika kuat di Manahan, tapi di kandang lawan bocor.
+
+Selasa, 8 Desember, Persibo menjamu Persika Karanganyar di Stadion Letjen H. Soedirman, kick-off 15.30 WIB, Matchday 7 Grup B.
+
+Di Manahan Persika cuma kebobolan satu gol dari tiga laga. Di laga tandang sudah kemasukan empat: imbang 1-1 di Gresik, menang 1-0 di Persiba, kalah 2-3 di Persibangga. Persibo di kandang belum kalah, menang sekali dan seri dua kali.
+
+Prediksi kami 1-1. Iqbal mencetak tiga dari lima gol Persibo musim ini.
+
+Ini analisis, bukan hasil pertandingan. Klasemen dan jadwal tiap hari di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PersikaKaranganyar
+
+### Versi pendek (story / X)
+
+Persibo vs Persika, Selasa 8 Desember, 15.30 WIB di Soedirman. Persika kebobolan empat gol dari tiga laga tandang. Prediksi kami 1-1. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.

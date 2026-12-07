@@ -73,6 +73,21 @@
     "selector": "#slide-3"
   },
   {
+    "out": "prediksi-persika-1",
+    "url": "/sosmed/prediksi/persika",
+    "selector": "#slide-1"
+  },
+  {
+    "out": "prediksi-persika-2",
+    "url": "/sosmed/prediksi/persika",
+    "selector": "#slide-2"
+  },
+  {
+    "out": "prediksi-persika-3",
+    "url": "/sosmed/prediksi/persika",
+    "selector": "#slide-3"
+  },
+  {
     "out": "lineup-persipa",
     "mode": "lineup",
     "date": "13 November 2026",
@@ -344,6 +359,16 @@
     "away": "PERSIBO Bojonegoro",
     "venue": "TRISANJA",
     "md": 2
+  },
+  {
+    "out": "laga-persika",
+    "date": "8 Desember 2026",
+    "time": "15:30",
+    "home": "PERSIBO BOJONEGORO",
+    "away": "PERSIKA KARANGANYAR",
+    "venue": "LETJEN H. SOEDIRMAN",
+    "grup": "B",
+    "md": 7
   },
   {
     "out": "uji-coba-ps-ngada",
