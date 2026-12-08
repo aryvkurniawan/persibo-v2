@@ -487,6 +487,22 @@ Latuconsina masuk XI, Rangga ke bangku. Persibo vs Persika Karanganyar, Selasa 8
 
 ---
 
+## 28. Poster hasil babak 1 vs Persika Karanganyar (`hasil-persika-babak1.png`)
+
+Babak pertama selesai: Persibo 0-1 Persika Karanganyar.
+
+Febrian mencetak gol menit 32. Skor bertahan sampai turun minum.
+
+Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 7 Grup B. Jalannya pertandingan dan klasemen ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Turun minum: Persibo 0-1 Persika Karanganyar. Febrian menit 32. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
