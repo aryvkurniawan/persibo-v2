@@ -491,7 +491,7 @@ Latuconsina masuk XI, Rangga ke bangku. Persibo vs Persika Karanganyar, Selasa 8
 
 Babak pertama selesai: Persibo 0-1 Persika Karanganyar.
 
-Febrian mencetak gol menit 32. Skor bertahan sampai turun minum.
+Febrian mencetak gol menit 33. Skor bertahan sampai turun minum.
 
 Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 7 Grup B. Jalannya pertandingan dan klasemen ada di persibo.com.
 
@@ -499,7 +499,7 @@ Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 7 Grup B. Jalannya per
 
 ### Versi pendek (story / X)
 
-Turun minum: Persibo 0-1 Persika Karanganyar. Febrian menit 32. persibo.com
+Turun minum: Persibo 0-1 Persika Karanganyar. Febrian menit 33. persibo.com
 
 ---
 
@@ -507,7 +507,7 @@ Turun minum: Persibo 0-1 Persika Karanganyar. Febrian menit 32. persibo.com
 
 Persibo 0-1 Persika Karanganyar.
 
-Febrian mencetak gol menit 32. Tidak ada balasan sampai peluit akhir.
+Febrian mencetak gol menit 33. Tidak ada balasan sampai peluit akhir.
 
 Kekalahan pertama Persibo di kandang musim ini. Poin tetap 8. Berikutnya tandang ke Gresik United, 12 Desember.
 
@@ -517,7 +517,7 @@ Jalannya laga, klasemen, dan jadwal ada di persibo.com.
 
 ### Versi pendek (story / X)
 
-Hasil akhir: Persibo 0-1 Persika Karanganyar. Febrian menit 32. Kekalahan pertama di kandang musim ini. Berikutnya Gresik United, 12 Desember. persibo.com
+Hasil akhir: Persibo 0-1 Persika Karanganyar. Febrian menit 33. Kekalahan pertama di kandang musim ini. Berikutnya Gresik United, 12 Desember. persibo.com
 
 ---
 
