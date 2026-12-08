@@ -357,6 +357,20 @@
     ]
   },
   {
+    "out": "hasil-persika",
+    "mode": "hasil",
+    "date": "8 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PERSIKA KARANGANYAR",
+    "venue": "Stadion Letjen H. Soedirman",
+    "md": 7,
+    "hs": "0",
+    "as": "1",
+    "scorers": [
+      { "minute": "32'", "player": "FEBRIAN", "team": "Persika Karanganyar" }
+    ]
+  },
+  {
     "out": "hasil-putra-sang-fajar",
     "mode": "hasil",
     "date": "26 November 2026",

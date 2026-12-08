@@ -503,6 +503,24 @@ Turun minum: Persibo 0-1 Persika Karanganyar. Febrian menit 32. persibo.com
 
 ---
 
+## 29. Poster hasil akhir vs Persika Karanganyar (`hasil-persika.png`)
+
+Persibo 0-1 Persika Karanganyar.
+
+Febrian mencetak gol menit 32. Tidak ada balasan sampai peluit akhir.
+
+Kekalahan pertama Persibo di kandang musim ini. Poin tetap 8. Berikutnya tandang ke Gresik United, 12 Desember.
+
+Jalannya laga, klasemen, dan jadwal ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Hasil akhir: Persibo 0-1 Persika Karanganyar. Febrian menit 32. Kekalahan pertama di kandang musim ini. Berikutnya Gresik United, 12 Desember. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
