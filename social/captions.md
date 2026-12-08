@@ -469,6 +469,24 @@ Persibo vs Persika, Selasa 8 Desember, 15.30 WIB di Soedirman. Persika kebobolan
 
 ---
 
+## 27. Poster lineup kandang Persika Karanganyar (`lineup-persika.png`)
+
+Latuconsina naik ke XI, Rangga turun ke bangku.
+
+Persibo ganti bentuk: tiga bek tengah, empat gelandang, Romeo dan Iqbal di sayap. Diaz di bawah mistar, ban kapten tetap di lengan Angger.
+
+Selasa, 8 Desember, Persibo menjamu Persika Karanganyar di Stadion Letjen H. Soedirman, kick-off 15.30 WIB. Matchday 7 Grup B, selisih tiga poin di tabel.
+
+Susunan lengkap dan perangkat laga ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Latuconsina masuk XI, Rangga ke bangku. Persibo vs Persika Karanganyar, Selasa 8 Desember, 15.30 WIB di Soedirman. Formasi 3-4-3. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.

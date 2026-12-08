@@ -275,6 +275,42 @@
     ]
   },
   {
+    "out": "lineup-persika",
+    "mode": "lineup",
+    "date": "8 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PERSIKA KARANGANYAR",
+    "venue": "Stadion Letjen H. Soedirman",
+    "md": 7,
+    "formation": "3-4-3",
+    "coach": "I Putu Gede Swi Santoso",
+    "xi": [
+      { "no": 20, "name": "Diaz", "pos": "KIP" },
+      { "no": 3, "name": "Angger (C)", "pos": "BEK" },
+      { "no": 6, "name": "Shevanton", "pos": "BEK" },
+      { "no": 26, "name": "Rio Valentino", "pos": "BEK" },
+      { "no": 18, "name": "M. Syahril", "pos": "GEL" },
+      { "no": 8, "name": "Marvin", "pos": "GEL" },
+      { "no": 23, "name": "Dios D. A", "pos": "GEL" },
+      { "no": 29, "name": "J. Latuconsina", "pos": "GEL" },
+      { "no": 10, "name": "Iqbal", "pos": "PEN" },
+      { "no": 7, "name": "Sehabudin", "pos": "PEN" },
+      { "no": 27, "name": "Romeo", "pos": "PEN" }
+    ],
+    "subs": [
+      { "no": 9, "name": "Kaka" },
+      { "no": 11, "name": "Rifaldi" },
+      { "no": 12, "name": "Fuad" },
+      { "no": 13, "name": "Rangga" },
+      { "no": 14, "name": "A. Fernandi" },
+      { "no": 15, "name": "Zulkifli" },
+      { "no": 25, "name": "Aaron Y" },
+      { "no": 33, "name": "O. Chanigio" },
+      { "no": 34, "name": "Kafka" },
+      { "no": 76, "name": "Jojo" }
+    ]
+  },
+  {
     "out": "hasil-persiba-babak1",
     "mode": "hasil",
     "babak": "1",

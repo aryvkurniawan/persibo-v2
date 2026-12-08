@@ -636,5 +636,83 @@
     },
     "kickoff_time": "15:30",
     "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "match_url": "https://www.ileague.id/result/detail/LIGA_NUSANTARA_2026-27/2026-12-08/PERSIBO_BOJONEGORO/PERSIKA_KARANGANYAR",
+    "scraped_at": "2026-12-08",
+    "date": "8 Desember 2026",
+    "venue": "LETJEN H. SOEDIRMAN",
+    "home_team": "PERSIBO Bojonegoro",
+    "away_team": "PERSIKA KARANGANYAR",
+    "lineups": {
+      "home_team": {
+        "starting_xi": [
+          { "name": "DIAZ", "jersey_number": 20, "position": "Penjaga Gawang" },
+          { "name": "ANGGER", "jersey_number": 3, "position": "Belakang", "captain": true },
+          { "name": "SHEVANTON", "jersey_number": 6, "position": "Belakang" },
+          { "name": "RIO VALENTINO", "jersey_number": 26, "position": "Belakang" },
+          { "name": "M.SYAHRIL", "jersey_number": 18, "position": "Gelandang" },
+          { "name": "MARVIN", "jersey_number": 8, "position": "Gelandang" },
+          { "name": "DIOS D. A", "jersey_number": 23, "position": "Gelandang" },
+          { "name": "J LATUCONSINA", "jersey_number": 29, "position": "Gelandang" },
+          { "name": "IQBAL", "jersey_number": 10, "position": "Penyerang" },
+          { "name": "SEHABUDIN", "jersey_number": 7, "position": "Penyerang" },
+          { "name": "ROMEO", "jersey_number": 27, "position": "Penyerang" }
+        ],
+        "substitutes": [
+          { "name": "KAKA", "jersey_number": 9, "position": null },
+          { "name": "RIFALDI", "jersey_number": 11, "position": null },
+          { "name": "FUAD", "jersey_number": 12, "position": null },
+          { "name": "RANGGA", "jersey_number": 13, "position": null },
+          { "name": "A. FERNANDI", "jersey_number": 14, "position": null },
+          { "name": "ZULKIFLI", "jersey_number": 15, "position": null },
+          { "name": "AARON Y", "jersey_number": 25, "position": null },
+          { "name": "O. CHANIGIO", "jersey_number": 33, "position": null },
+          { "name": "KAFKA", "jersey_number": 34, "position": null },
+          { "name": "JOJO", "jersey_number": 76, "position": null }
+        ],
+        "coach": "I Putu Gede Swi Santoso"
+      },
+      "away_team": {
+        "starting_xi": [
+          { "name": "NURI AGUS", "jersey_number": 31, "position": "Penjaga Gawang" },
+          { "name": "DHANU", "jersey_number": 3, "position": "Belakang" },
+          { "name": "ABI DEFA", "jersey_number": 4, "position": "Gelandang", "captain": true },
+          { "name": "IFAN", "jersey_number": 5, "position": "Belakang" },
+          { "name": "REXO DOLBY", "jersey_number": 7, "position": "Gelandang" },
+          { "name": "ARIF A.M", "jersey_number": 14, "position": "Gelandang" },
+          { "name": "LIONEL", "jersey_number": 16, "position": "Penyerang" },
+          { "name": "SYAIFUL", "jersey_number": 18, "position": "Penyerang" },
+          { "name": "RELOSA RIVAN", "jersey_number": 36, "position": "Gelandang" },
+          { "name": "MUSRIL", "jersey_number": 38, "position": "Belakang" },
+          { "name": "FEBRIAN", "jersey_number": 91, "position": "Gelandang" }
+        ],
+        "substitutes": [
+          { "name": "M. FAZA", "jersey_number": 1, "position": null },
+          { "name": "RAGIL", "jersey_number": 6, "position": null },
+          { "name": "YOGIEK", "jersey_number": 8, "position": null },
+          { "name": "RAYYAN", "jersey_number": 10, "position": null },
+          { "name": "REYHAN F", "jersey_number": 11, "position": null },
+          { "name": "RONI SUGENG", "jersey_number": 12, "position": null },
+          { "name": "W.FEBRIYANTI", "jersey_number": 23, "position": null },
+          { "name": "M.IQBAL", "jersey_number": 28, "position": null },
+          { "name": "FADHIL", "jersey_number": 32, "position": null },
+          { "name": "AZIZ", "jersey_number": 52, "position": null }
+        ],
+        "coach": "TAUFIQ"
+      }
+    },
+    "events": [],
+    "statistics": {},
+    "officials": {
+      "referee": "DEDE PERNANDO",
+      "assistant_referee_1": "NUKI SAPUTRA",
+      "assistant_referee_2": "PERI CAHYONO",
+      "fourth_official": "PURBASTIAR",
+      "match_commissioner": "FAJAR IBRAHIM",
+      "referee_assessor": "TAUFIK ISHAK"
+    },
+    "kickoff_time": "15:30",
+    "base_team": "PERSIBO Bojonegoro"
   }
 ]
