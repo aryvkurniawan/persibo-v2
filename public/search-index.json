@@ -1047,21 +1047,21 @@
     {
       "id": "2026-12-04-persibo-bojonegoro-vs-persiba-bantul",
       "title": "PERSIBO BOJONEGORO vs PERSIBA BANTUL",
-      "subtitle": "Jadwal 15:30 • 4 Desember 2026",
+      "subtitle": "2:1 • 4 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-12-04-persibo-bojonegoro-vs-persiba-bantul",
       "category": "Pertandingan",
-      "searchText": "persibo bojonegoro persiba bantul letjen h. soedirman  4 desember 2026",
+      "searchText": "persibo bojonegoro persiba bantul letjen h. soedirman 2:1 4 desember 2026",
       "image": null
     },
     {
       "id": "2026-12-08-persibo-bojonegoro-vs-persika-karanganyar",
       "title": "PERSIBO BOJONEGORO vs PERSIKA KARANGANYAR",
-      "subtitle": "Jadwal 15:30 • 8 Desember 2026",
+      "subtitle": "0:1 • 8 Desember 2026",
       "description": "Pertandingan Liga Nusantara 2026-27 di LETJEN H. SOEDIRMAN",
       "url": "/pertandingan/2026-12-08-persibo-bojonegoro-vs-persika-karanganyar",
       "category": "Pertandingan",
-      "searchText": "persibo bojonegoro persika karanganyar letjen h. soedirman  8 desember 2026",
+      "searchText": "persibo bojonegoro persika karanganyar letjen h. soedirman 0:1 8 desember 2026",
       "image": null
     },
     {
@@ -1157,26 +1157,6 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851408.png"
     },
     {
-      "id": "pesik",
-      "title": "Pesik",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "pesik",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png"
-    },
-    {
-      "id": "batavia-fc",
-      "title": "Batavia FC",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "batavia fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png"
-    },
-    {
       "id": "persikota-kota-tangerang",
       "title": "PERSIKOTA Kota Tangerang",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1197,6 +1177,26 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png"
     },
     {
+      "id": "pesik",
+      "title": "Pesik",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "pesik",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png"
+    },
+    {
+      "id": "batavia-fc",
+      "title": "Batavia FC",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "batavia fc",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png"
+    },
+    {
       "id": "persitara-jakarta-utara",
       "title": "PERSITARA Jakarta Utara",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1205,26 +1205,6 @@
       "category": "Tim",
       "searchText": "persitara jakarta utara",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png"
-    },
-    {
-      "id": "putra-sang-fajar-fc",
-      "title": "Putra Sang Fajar FC",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "putra sang fajar fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png"
-    },
-    {
-      "id": "persika-karanganyar",
-      "title": "PERSIKA Karanganyar",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "persika karanganyar",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png"
     },
     {
       "id": "gresik-united-fc",
@@ -1237,14 +1217,24 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png"
     },
     {
-      "id": "persiba-bantul",
-      "title": "PERSIBA Bantul",
+      "id": "persika-karanganyar",
+      "title": "PERSIKA Karanganyar",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "persiba bantul",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png"
+      "searchText": "persika karanganyar",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png"
+    },
+    {
+      "id": "putra-sang-fajar-fc",
+      "title": "Putra Sang Fajar FC",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "putra sang fajar fc",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png"
     },
     {
       "id": "persibo-bojonegoro",
@@ -1257,14 +1247,14 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png"
     },
     {
-      "id": "persinga-ngawi",
-      "title": "Persinga Ngawi",
+      "id": "persiba-bantul",
+      "title": "PERSIBA Bantul",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "persinga ngawi",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png"
+      "searchText": "persiba bantul",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png"
     },
     {
       "id": "persibangga",
@@ -1277,13 +1267,23 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png"
     },
     {
-      "id": "persipa",
-      "title": "PERSIPA",
+      "id": "persinga-ngawi",
+      "title": "Persinga Ngawi",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
       "description": "Tim dari Liga Nusantara 2026-27",
       "url": "/klasemen",
       "category": "Tim",
-      "searchText": "persipa",
+      "searchText": "persinga ngawi",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png"
+    },
+    {
+      "id": "persipa--3",
+      "title": "Persipa (-3)",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "persipa (-3)",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png"
     },
     {
@@ -1307,16 +1307,6 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png"
     },
     {
-      "id": "pasuruan-united",
-      "title": "Pasuruan United",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "pasuruan united",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png"
-    },
-    {
       "id": "persikutim-united",
       "title": "PERSIKUTIM United",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1325,16 +1315,6 @@
       "category": "Tim",
       "searchText": "persikutim united",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png"
-    },
-    {
-      "id": "psn-ngada",
-      "title": "Psn Ngada",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "psn ngada",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png"
     },
     {
       "id": "persipani",
@@ -1347,6 +1327,36 @@
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png"
     },
     {
+      "id": "pasuruan-united",
+      "title": "Pasuruan United",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "pasuruan united",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png"
+    },
+    {
+      "id": "donggala-united-fc",
+      "title": "Donggala United FC",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "donggala united fc",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png"
+    },
+    {
+      "id": "psn-ngada",
+      "title": "Psn Ngada",
+      "subtitle": "Tim Liga Nusantara · lihat klasemen",
+      "description": "Tim dari Liga Nusantara 2026-27",
+      "url": "/klasemen",
+      "category": "Tim",
+      "searchText": "psn ngada",
+      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png"
+    },
+    {
       "id": "persinab-fc",
       "title": "Persinab FC",
       "subtitle": "Tim Liga Nusantara · lihat klasemen",
@@ -1355,16 +1365,6 @@
       "category": "Tim",
       "searchText": "persinab fc",
       "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png"
-    },
-    {
-      "id": "donggala-fc",
-      "title": "Donggala FC",
-      "subtitle": "Tim Liga Nusantara · lihat klasemen",
-      "description": "Tim dari Liga Nusantara 2026-27",
-      "url": "/klasemen",
-      "category": "Tim",
-      "searchText": "donggala fc",
-      "image": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png"
     }
   ]
 }
