@@ -519,6 +519,20 @@ Jalannya laga, klasemen, dan jadwal ada di persibo.com.
 
 Hasil akhir: Persibo 0-1 Persika Karanganyar. Febrian menit 33. Kekalahan pertama di kandang musim ini. Berikutnya Gresik United, 12 Desember. persibo.com
 
+## 30. Poster jadwal tandang vs Gresik United (`laga-gresik-tandang.png`)
+
+Sabtu ini Persibo tandang ke Gresik United.
+
+Kick-off 15.30 WIB di Gelora Joko Samudro, Sabtu 12 Desember. Laga Matchday 8 Grup B.
+
+Jadwal dan klasemen ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #Bojonegoro #LigaNusantara #GresikUnited
+
+### Versi pendek (story / X)
+
+Sabtu, 12 Desember, Gresik United vs Persibo. Kick-off 15.30 WIB di Gelora Joko Samudro, Matchday 8 Grup B. persibo.com
+
 ---
 
 ## Catatan
