@@ -25,7 +25,7 @@ const awayTeam = match.away_team;
 const homeTeamLogo = isPersiboHome ? '/logo-32.png' : (getTeamLogo(teams, homeTeam) || null);
 const awayTeamLogo = isPersiboAway ? '/logo-32.png' : (getTeamLogo(teams, awayTeam) || null);
 
-const statusLabel = isCompleted ? (persiboWon ? 'MENANG' : persiboLost ? 'KALAH' : 'SERI') : 'JADWAL';
+const statusLabel = isCompleted ? (persiboWon ? 'MENANG' : persiboLost ? 'KALAH' : 'SERI') : 'AKAN DATANG';
 const statusClass = isCompleted
   ? persiboWon
     ? 'border-green-500/40 text-green-400'
@@ -72,7 +72,7 @@ const statusClass = isCompleted
       ) : (
         <>
           <span class="font-cond text-2xl font-semibold leading-none text-white/25">VS</span>
-          <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-white/45">{match.time ?? '15.30'}</span>
+          <span class="text-[10px] font-bold uppercase tracking-[0.14em] text-white/45">{match.time ?? '—'}</span>
         </>
       )}
     </div>
@@ -101,7 +101,7 @@ const statusClass = isCompleted
         href={`/pertandingan/${getMatchDetailSlug(match)}`}
         class="text-[11px] font-bold uppercase tracking-[0.18em] text-primary hover:text-primary/80"
       >
-        Detail →
+        Detail laga →
       </a>
       {match.match_url && (
         <a

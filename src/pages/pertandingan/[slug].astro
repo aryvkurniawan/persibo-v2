@@ -135,8 +135,8 @@ const breadcrumbItems = [
 ---
 
 <Layout
-  title={`${fixture.home_team} vs ${fixture.away_team} - ${isCompleted ? 'Hasil' : 'Jadwal'} Pertandingan (Unofficial)`}
-  description={`${isCompleted ? 'Hasil' : 'Jadwal'} pertandingan ${fixture.home_team} vs ${fixture.away_team} di ${competitionName} ${seasonLabel}. ${matchState}, tanggal ${fixture.date}, venue ${fixture.venue}.`}
+  title={`${fixture.home_team} vs ${fixture.away_team} - ${isCompleted ? 'Hasil' : 'Jadwal'} Pertandingan`}
+  description={`${isCompleted ? 'Hasil' : 'Jadwal'} pertandingan ${fixture.home_team} vs ${fixture.away_team} di ${competitionName} ${seasonLabel}. ${matchState}, tanggal ${fixture.date}, di ${fixture.venue}.`}
 >
   <div class="mx-auto max-w-7xl px-4 py-8 lg:px-6 lg:py-12">
     <Breadcrumb items={breadcrumbItems} />
@@ -264,8 +264,8 @@ const breadcrumbItems = [
     {(homeLineup || awayLineup) && (
       <section class="mt-8">
         <div class="mb-3 flex items-end justify-between border-b border-white/15 pb-3">
-          <h2 class="font-cond text-2xl font-bold uppercase leading-none tracking-wide text-white">Lineup</h2>
-          <span class="text-[11px] uppercase tracking-[0.18em] text-white/30">Starting XI</span>
+          <h2 class="font-cond text-2xl font-bold uppercase leading-none tracking-wide text-white">Susunan pemain</h2>
+          <span class="text-[11px] uppercase tracking-[0.18em] text-white/30">Pemain inti</span>
         </div>
         <div class="grid grid-cols-1 gap-3 lg:grid-cols-2">
           {homeLineup && <LineupPitch lineup={homeLineup} teamName={fixture.home_team} side="home" />}
@@ -273,7 +273,7 @@ const breadcrumbItems = [
         </div>
         {!awayLineup && (
           <p class="mt-2 text-[10px] uppercase tracking-[0.14em] text-white/25">
-            Lineup lawan belum tersedia di sumber.
+            Susunan pemain lawan belum tersedia.
           </p>
         )}
       </section>

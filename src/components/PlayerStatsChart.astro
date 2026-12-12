@@ -79,7 +79,7 @@ const assists = 0; // Will be populated if data available
           {player.position?.toUpperCase().includes('GAWANG') && totalSaves > 0 && (
             <div class="flex items-center gap-2">
               <div class="h-2 w-2 bg-yellow-500"></div>
-              <span class="text-white/45">Saves</span>
+              <span class="text-white/45">Penyelamatan</span>
             </div>
           )}
         </div>
@@ -88,7 +88,7 @@ const assists = 0; // Will be populated if data available
 
     <!-- Career Totals -->
     <div class="border border-white/12 bg-[#0c0b0f] p-4">
-      <h4 class="mb-3 border-b border-white/10 pb-3 text-[11px] font-bold uppercase tracking-[0.18em] text-primary">Total Karir</h4>
+      <h4 class="mb-3 border-b border-white/10 pb-3 text-[11px] font-bold uppercase tracking-[0.18em] text-primary">Total Karier</h4>
       <div class="grid grid-cols-2 lg:grid-cols-3 gap-4">
         <div class="flex flex-col">
           <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-white/35 mb-1">Total Main</p>
@@ -100,7 +100,7 @@ const assists = 0; // Will be populated if data available
         </div>
         {player.position?.toUpperCase().includes('GAWANG') && totalSaves > 0 && (
           <div class="flex flex-col">
-            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-white/35 mb-1">Total Saves</p>
+            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-white/35 mb-1">Total Penyelamatan</p>
             <p class="text-2xl font-bold text-yellow-500">{totalSaves}</p>
           </div>
         )}
@@ -224,7 +224,7 @@ const assists = 0; // Will be populated if data available
           
           if (isGoalkeeper && totalSaves > 0) {
             datasets.push({
-              label: 'Saves',
+              label: 'Penyelamatan',
               data: saves,
               borderColor: 'rgb(234, 179, 8)',
               backgroundColor: 'rgba(234, 179, 8, 0.1)',

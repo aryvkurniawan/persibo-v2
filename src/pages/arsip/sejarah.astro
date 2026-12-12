@@ -34,22 +34,22 @@ const detailedSeasons = [
 ---
 
 <Layout
-  title="Sejarah PERSIBO Bojonegoro - Prestasi dan Musim Lama (Unofficial)"
-  description={`Sejarah PERSIBO Bojonegoro: ${honours.length} gelar dan ${seasons.length} musim lama dengan hasil pertandingan, dari arsip RSSSF.`}
+  title="Sejarah PERSIBO Bojonegoro - Prestasi dan Musim Lama"
+  description={`Sejarah PERSIBO Bojonegoro: ${honours.length} prestasi dan ${seasons.length} musim lama dengan hasil pertandingan, dari arsip RSSSF.`}
 >
   <div class="mx-auto max-w-7xl px-4 py-8 lg:px-6 lg:py-12">
     <PageHeader
       label="Arsip"
       title="Sejarah"
-      meta={`${honours.length} gelar`}
-      description="Gelar dan hasil pertandingan PERSIBO Bojonegoro sebelum Liga Nusantara. Hanya skor yang tersimpan, tanpa susunan pemain, kartu, atau wasit."
+      meta={`${honours.length} prestasi`}
+      description="Prestasi dan hasil pertandingan PERSIBO Bojonegoro sebelum Liga Nusantara. Hanya skor yang tersimpan, tanpa susunan pemain, kartu, atau wasit."
     />
 
     <!-- Honours -->
     <section class="mt-8">
       <div class="mb-4 flex items-end justify-between border-b border-white/15 pb-3">
         <h2 class="font-cond text-2xl font-bold uppercase tracking-wide text-white">Prestasi</h2>
-        <span class="text-[10px] uppercase tracking-[0.18em] text-white/30">{honours.length} gelar</span>
+        <span class="text-[10px] uppercase tracking-[0.18em] text-white/30">{honours.length} prestasi</span>
       </div>
       <ul class="grid gap-px bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
         {honours.map((item) => (
@@ -65,7 +65,7 @@ const detailedSeasons = [
     <section class="mt-10">
       <div class="mb-4 flex items-end justify-between border-b border-white/15 pb-3">
         <h2 class="font-cond text-2xl font-bold uppercase tracking-wide text-white">Arsip lengkap</h2>
-        <span class="text-[10px] uppercase tracking-[0.18em] text-white/30">punya detail laga</span>
+        <span class="text-[10px] uppercase tracking-[0.18em] text-white/30">dengan detail laga</span>
       </div>
       <div class="grid gap-3 sm:grid-cols-2">
         {detailedSeasons.map((item) => (
@@ -145,12 +145,12 @@ const detailedSeasons = [
                         <tr class="border-b border-white/10 text-[10px] uppercase tracking-[0.14em] text-white/30">
                           <th class="w-8 px-2 py-2 text-left font-bold">#</th>
                           <th class="px-2 py-2 text-left font-bold">Klub</th>
-                          <th class="w-9 px-2 py-2 text-right font-bold">Mn</th>
+                          <th class="w-9 px-2 py-2 text-right font-bold">Main</th>
                           <th class="hidden w-9 px-2 py-2 text-right font-bold sm:table-cell">M</th>
                           <th class="hidden w-9 px-2 py-2 text-right font-bold sm:table-cell">S</th>
                           <th class="hidden w-9 px-2 py-2 text-right font-bold sm:table-cell">K</th>
                           <th class="hidden w-12 px-2 py-2 text-right font-bold sm:table-cell">Gol</th>
-                          <th class="w-10 px-2 py-2 text-right font-bold">Pts</th>
+                          <th class="w-12 px-2 py-2 text-right font-bold">Poin</th>
                         </tr>
                       </thead>
                       <tbody class="divide-y divide-white/5">
@@ -161,7 +161,7 @@ const detailedSeasons = [
                               <td class={`px-2 py-2 text-[11px] tnum ${own ? 'text-primary' : 'text-white/35'}`}>{row.pos}</td>
                               <td class={`px-2 py-2 text-[12px] ${own ? 'font-semibold text-white' : 'text-white/60'}`}>
                                 {row.club}
-                                {row.note && <span class="ml-2 text-[10px] uppercase tracking-[0.1em] text-white/25">{row.note}</span>}
+                                {row.note && <span class="ml-2 text-[10px] uppercase tracking-[0.1em] text-white/25">{{ Relegated: 'Degradasi', Qualified: 'Lolos' }[row.note] ?? row.note}</span>}
                               </td>
                               <td class="px-2 py-2 text-right text-[11px] tnum text-white/45">{row.p}</td>
                               <td class="hidden px-2 py-2 text-right text-[11px] tnum text-white/45 sm:table-cell">{row.w}</td>
@@ -175,6 +175,7 @@ const detailedSeasons = [
                       </tbody>
                     </table>
                   </div>
+                  <p class="mt-2 text-[10px] uppercase tracking-[0.14em] text-white/30">Main · M: menang · S: seri · K: kalah · Gol: gol masuk–kemasukan · Poin</p>
                 </div>
               ))}
 
@@ -218,7 +219,7 @@ const detailedSeasons = [
                           </span>
                           {match.round && (
                             <span class="hidden w-24 shrink-0 truncate text-right text-[10px] uppercase tracking-[0.12em] text-white/25 sm:block">
-                              {match.round.replace(/ \[.*$/, '')}
+                              {match.round.replace(/ \[.*$/, '').replace('Semifinals', 'Semifinal').replace('Quarterfinals', 'Perempat final')}
                             </span>
                           )}
                         </li>

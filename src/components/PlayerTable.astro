@@ -23,7 +23,7 @@ interface Props {
   emptyLabel?: string;
 }
 
-const { rows, showSeasons = false, emptyLabel = 'Tidak ada pemain yang ditemukan.' } = Astro.props;
+const { rows, showSeasons = false, emptyLabel = 'Tidak ada pemain yang ditemukan. Coba ubah filter posisi.' } = Astro.props;
 
 // Grouping by position keeps the list readable without asking the reader to
 // sort it themselves: goalkeepers first, then the line behind them.
@@ -70,7 +70,7 @@ const hasAge = rows.some((r) => r.age);
             </th>
             {hasSaves && (
               <th scope="col" class="hidden w-14 py-2.5 pr-3 text-right font-bold sm:table-cell">
-                <span class="sm:hidden">S</span><span class="hidden sm:inline">Saves</span>
+                <span class="sm:hidden">S</span><span class="hidden sm:inline">Penyelamatan</span>
               </th>
             )}
           </>
