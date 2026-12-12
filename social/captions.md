@@ -323,11 +323,11 @@ Hasil akhir: Putra Sang Fajar 1-0 Persibo. Gol KOMAR menit 50. Persibo belum men
 
 ## 19. Poster klasemen Grup B (`klasemen-grup-b.png`)
 
-Gresik United masih di puncak Grup B. 16 poin dari 8 laga, belum pernah kalah. Terakhir mereka ditahan Persibo 0-0 di Gelora Joko Samudro, 12 Desember.
+Gresik United masih di puncak Grup B. 16 poin dari 8 laga, belum pernah kalah. Kemarin mereka ditahan Persibo 0-0 di Gelora Joko Samudro.
 
-Persibo bawa pulang satu poin dari tandang ke Gresik. Poin sekarang 9 dari 8 laga, tetap di peringkat 4. Di bawahnya Persiba Bantul dan Persibangga sama-sama 8 poin, Persiba unggul selisih gol.
+Persiba Bantul pulang membawa tiga poin dari Karanganyar. Mereka menang 2-1 atas Persika, 12 Desember, dan naik ke peringkat 4 dengan 11 poin. Persibo tergeser ke peringkat 5, poin tetap 9 dari 8 laga.
 
-Persika 14 poin di peringkat 2, Putra Sang Fajar 13 di peringkat 3, keduanya baru main 7 kali. Persibangga seri 1-1 lawan Persinga Ngawi dan sekarang mengoleksi 8 poin. Persinga 6 poin, Persipa tetap 3 setelah potongan poin.
+Persika tetap 14 poin di peringkat 2 walau kalah, Putra Sang Fajar 13 poin di peringkat 3. Persibangga dan Persinga bermain 0-0; Persibangga tetap 8 poin, Persinga 6 poin. Persipa paling bawah dengan 3 poin setelah potongan poin.
 
 Berikutnya Persibo menjamu Putra Sang Fajar di Stadion Letjen H. Soedirman, Kamis 17 Desember, kick-off 15.30 WIB. Klasemen lengkap tiap hari di persibo.com.
 
@@ -335,7 +335,7 @@ Berikutnya Persibo menjamu Putra Sang Fajar di Stadion Letjen H. Soedirman, Kami
 
 ### Versi pendek (story / X)
 
-Gresik United masih puncak Grup B dengan 16 poin dari 8 laga. Persibo seri 0-0 di kandang Gresik, tetap peringkat 4 dengan 9 poin. Berikutnya menjamu Putra Sang Fajar, 17 Desember. persibo.com
+Gresik United masih puncak Grup B dengan 16 poin. Persiba Bantul menang 2-1 di kandang Persika dan naik ke peringkat 4 dengan 11 poin; Persibo turun ke peringkat 5 dengan 9 poin. Berikutnya menjamu Putra Sang Fajar, 17 Desember. persibo.com
 
 ---
 
