@@ -744,5 +744,102 @@
     },
     "kickoff_time": "15:30",
     "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "match_url": "https://www.ileague.id/result/detail/LIGA_NUSANTARA_2026-27/2026-12-12/GRESIK_UNITED_FC/PERSIBO_BOJONEGORO",
+    "scraped_at": "2026-12-12",
+    "date": "12 Desember 2026",
+    "venue": "GELORA JOKO SAMUDRO",
+    "home_team": "GRESIK UNITED FC",
+    "away_team": "PERSIBO Bojonegoro",
+    "score": "0:0",
+    "home_score": 0,
+    "away_score": 0,
+    "lineups": {
+      "home_team": {
+        "starting_xi": [
+          { "name": "SYAMIL BAHIJ IRAWAN", "jersey_number": 77, "position": "Penjaga Gawang" },
+          { "name": "ALIF JAELANI", "jersey_number": 7, "position": "Gelandang", "substitution_minutes": [53] },
+          { "name": "DECO NOVERO PALANDI", "jersey_number": 9, "position": "Penyerang", "substitution_minutes": [45] },
+          { "name": "SAYFULLAH KADER", "jersey_number": 11, "position": "Penyerang", "substitution_minutes": [53] },
+          { "name": "M. SYAIFULLAH SALIM", "jersey_number": 13, "position": "Gelandang", "substitution_minutes": [45] },
+          { "name": "ADE M NUR SAIHITUA", "jersey_number": 16, "position": "Belakang" },
+          { "name": "ALDI TRI NUGROHO", "jersey_number": 18, "position": "Belakang" },
+          { "name": "MOHAMMAD JORDAN ZAMORANO", "jersey_number": 24, "position": "Gelandang", "substitution_minutes": [92] },
+          { "name": "SHAHIH ELANG RISHANDY", "jersey_number": 28, "position": "Penyerang" },
+          { "name": "JOKO SUPRIYANTO", "jersey_number": 33, "position": "Belakang", "captain": true },
+          { "name": "BHIRAWA ANORAGA", "jersey_number": 88, "position": "Belakang" }
+        ],
+        "substitutes": [
+          { "name": "DEDI TRI SAPUTRA", "jersey_number": 30, "position": null },
+          { "name": "M ALWI FURQON", "jersey_number": 8, "position": null, "substitution_minutes": [45] },
+          { "name": "RAFI HERLIAN ADINATA", "jersey_number": 10, "position": null, "substitution_minutes": [45] },
+          { "name": "MUHAMAD FADILLA AKBAR", "jersey_number": 15, "position": null, "substitution_minutes": [53] },
+          { "name": "MAULANA ILHAM JAYA KUSUMA", "jersey_number": 17, "position": null, "substitution_minutes": [92] },
+          { "name": "ABDUL RAHMAN", "jersey_number": 21, "position": null },
+          { "name": "MUHAMMAD BAIHAQI RIFAI", "jersey_number": 29, "position": null },
+          { "name": "WAHYU AGONG DRAJAT MULYONO", "jersey_number": 46, "position": null, "substitution_minutes": [53], "cards": ["yellow"] },
+          { "name": "NDAWI ERIKSON WANDIK", "jersey_number": 47, "position": null },
+          { "name": "DIAN ARDIANSYAH", "jersey_number": 85, "position": null }
+        ],
+        "coach": "JOKO SUSILO"
+      },
+      "away_team": {
+        "starting_xi": [
+          { "name": "DIAZ", "jersey_number": 20, "position": "Penjaga Gawang" },
+          { "name": "ANGGER", "jersey_number": 3, "position": "Gelandang", "captain": true, "substitution_minutes": [88] },
+          { "name": "SHEVANTON", "jersey_number": 6, "position": "Belakang", "cards": ["yellow"] },
+          { "name": "IQBAL", "jersey_number": 10, "position": "Belakang" },
+          { "name": "RIFALDI", "jersey_number": 11, "position": "Penyerang", "substitution_minutes": [64] },
+          { "name": "RANGGA", "jersey_number": 13, "position": "Gelandang" },
+          { "name": "M.SYAHRIL", "jersey_number": 18, "position": "Belakang", "substitution_minutes": [70] },
+          { "name": "DIOS D. A", "jersey_number": 23, "position": "Belakang" },
+          { "name": "RIO VALENTINO", "jersey_number": 26, "position": "Penyerang" },
+          { "name": "ROMEO", "jersey_number": 27, "position": "Penyerang", "substitution_minutes": [88] },
+          { "name": "ADI PURNAMA", "jersey_number": 58, "position": "Gelandang" }
+        ],
+        "substitutes": [
+          { "name": "A. FERNANDI", "jersey_number": 14, "position": null },
+          { "name": "SEHABUDIN", "jersey_number": 7, "position": null, "substitution_minutes": [64] },
+          { "name": "MARVIN", "jersey_number": 8, "position": null, "substitution_minutes": [70] },
+          { "name": "FUAD", "jersey_number": 12, "position": null },
+          { "name": "AARON Y", "jersey_number": 25, "position": null },
+          { "name": "J LATUCONSINA", "jersey_number": 29, "position": null },
+          { "name": "KAFKA", "jersey_number": 34, "position": null, "substitution_minutes": [88] },
+          { "name": "DECO", "jersey_number": 38, "position": null },
+          { "name": "JOJO", "jersey_number": 76, "position": null },
+          { "name": "PUTRA CHANIAGO", "jersey_number": 77, "position": null, "substitution_minutes": [88] }
+        ],
+        "coach": "I PUTU GEDE SWI SANTOSO"
+      }
+    },
+    "events": [
+      { "minute": "HT", "player": "M. SYAIFULLAH SALIM -> M ALWI FURQON", "type": "substitution", "team": "GRESIK UNITED FC" },
+      { "minute": "HT", "player": "DECO NOVERO PALANDI -> RAFI HERLIAN ADINATA", "type": "substitution", "team": "GRESIK UNITED FC" },
+      { "minute": "53'", "player": "ALIF JAELANI -> MUHAMAD FADILLA AKBAR", "type": "substitution", "team": "GRESIK UNITED FC" },
+      { "minute": "53'(1)", "player": "SAYFULLAH KADER -> WAHYU AGONG DRAJAT MULYONO", "type": "substitution", "team": "GRESIK UNITED FC" },
+      { "minute": "62'", "player": "WAHYU AGONG DRAJAT MULYONO", "type": "yellow_card", "team": "GRESIK UNITED FC" },
+      { "minute": "64'", "player": "RIFALDI -> SEHABUDIN", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "70'", "player": "M.SYAHRIL -> MARVIN", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "79'", "player": "SHEVANTON", "type": "yellow_card", "team": "PERSIBO Bojonegoro" },
+      { "minute": "88'", "player": "ROMEO -> KAFKA", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "88'(1)", "player": "ANGGER -> PUTRA CHANIAGO", "type": "substitution", "team": "PERSIBO Bojonegoro" },
+      { "minute": "90+2'", "player": "MOHAMMAD JORDAN ZAMORANO -> MAULANA ILHAM JAYA KUSUMA", "type": "substitution", "team": "GRESIK UNITED FC" }
+    ],
+    "statistics": {
+      "yellow_cards": { "home": 1, "away": 1 },
+      "red_cards": { "home": 0, "away": 0 }
+    },
+    "officials": {
+      "referee": "FAISAL ABDUL WAHID",
+      "assistant_referee_1": "MUHAMMAD FARIZWAN",
+      "assistant_referee_2": "TRI WIJAYA KUSUMA",
+      "fourth_official": "IKHWAN NAJIBULLAH",
+      "match_commissioner": "BHESI PANJI PRAWIRA",
+      "referee_assessor": "KUSNI"
+    },
+    "kickoff_time": "15:30",
+    "attendance": 7450,
+    "base_team": "PERSIBO Bojonegoro"
   }
 ]
