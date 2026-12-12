@@ -323,19 +323,19 @@ Hasil akhir: Putra Sang Fajar 1-0 Persibo. Gol KOMAR menit 50. Persibo belum men
 
 ## 19. Poster klasemen Grup B (`klasemen-grup-b.png`)
 
-Gresik United ambil puncak Grup B. 15 poin dari 7 laga, belum kalah sekali.
+Gresik United masih di puncak Grup B. 16 poin dari 8 laga, belum pernah kalah. Terakhir mereka ditahan Persibo 0-0 di Gelora Joko Samudro, 12 Desember.
 
-Persibo kalah 0-1 dari Persika Karanganyar di Soedirman, 8 Desember. Poin tetap 8 dari 7 laga, peringkat 4. Persiba Bantul juga 8 poin tapi di bawah Persibo karena kalah 1-2 di pertemuan 4 Desember.
+Persibo bawa pulang satu poin dari tandang ke Gresik. Poin sekarang 9 dari 8 laga, tetap di peringkat 4. Di bawahnya Persiba Bantul dan Persibangga sama-sama 8 poin, Persiba unggul selisih gol.
 
-Persika 14 di peringkat 2, Putra Sang Fajar 13 di peringkat 3. Persibangga 7, Persinga Ngawi 5, Persipa 3 setelah potongan poin.
+Persika 14 poin di peringkat 2, Putra Sang Fajar 13 di peringkat 3, keduanya baru main 7 kali. Persibangga seri 1-1 lawan Persinga Ngawi dan sekarang mengoleksi 8 poin. Persinga 6 poin, Persipa tetap 3 setelah potongan poin.
 
-Berikutnya Persibo tandang ke Gresik United, Sabtu 12 Desember, kick-off 15.30 WIB. Klasemen lengkap tiap hari di persibo.com.
+Berikutnya Persibo menjamu Putra Sang Fajar di Stadion Letjen H. Soedirman, Kamis 17 Desember, kick-off 15.30 WIB. Klasemen lengkap tiap hari di persibo.com.
 
 #Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
 
 ### Versi pendek (story / X)
 
-Gresik United puncak Grup B dengan 15 poin. Persibo kalah 0-1 dari Persika, tetap peringkat 4 dengan 8 poin dari 7 laga. Berikutnya tandang ke Gresik United, 12 Desember. persibo.com
+Gresik United masih puncak Grup B dengan 16 poin dari 8 laga. Persibo seri 0-0 di kandang Gresik, tetap peringkat 4 dengan 9 poin. Berikutnya menjamu Putra Sang Fajar, 17 Desember. persibo.com
 
 ---
 
