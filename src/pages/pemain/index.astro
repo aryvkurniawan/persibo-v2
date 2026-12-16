@@ -4,7 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import PlayerTable from '../../components/PlayerTable.astro';
 import SearchBar from '../../components/SearchBar.astro';
 import FilterBar from '../../components/FilterBar.astro';
-import { loadPlayers, loadPlayerDetails } from '../../utils/dataLoader';
+import { loadPlayers, loadPlayerDetails, findPlayerDetail } from '../../utils/dataLoader';
 
 const players = await loadPlayers();
 const playerDetails = await loadPlayerDetails();
@@ -16,7 +16,7 @@ const slugify = (name: string) => name.toLowerCase().replace(/\s+/g, '-').replac
 // Rows recomputed from match details are the only ones summed — iLeague's scraped
 // "Penampilan" counts squad listings and inflates every player (79 for 9 games).
 const rows = players.map((player) => {
-  const detail = playerDetails.find((pd) => pd.name === player.name);
+  const detail = findPlayerDetail(playerDetails, player.name);
   const totals = detail?.club_history
     ?.filter((row) => row.source === 'derived:matchDetails')
     .reduce(
@@ -29,7 +29,7 @@ const rows = players.map((player) => {
   );
   return {
     name: player.name,
-    slug: slugify(player.name),
+    slug: slugify(detail?.name ?? player.name),
     position: detail?.position || player.position || '',
     age: player.age,
     jersey: player.jersey_number,

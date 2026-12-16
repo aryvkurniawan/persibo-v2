@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-16T09:25:46.172Z",
+  "generated_at": "2026-12-16T09:25:47.827Z",
   "note": "Images mirrored from assets.ileague.id so past seasons survive the source going away.",
-  "count": 147,
+  "count": 148,
   "assets": [
     {
       "source_url": "https://liasfiles.ileague.id:8443/liasfile/official/101/29/OF240764.jpg",
@@ -195,19 +195,6 @@
       ]
     },
     {
-      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE26095099.jpg",
-      "path": "/img/players/alfath.jpg",
-      "bytes": 21307,
-      "width": 300,
-      "sha256": "dfca57c885b1f5e5",
-      "fetched_at": "2026-11-16T09:25:46.144Z",
-      "kind": "player-photo",
-      "name": "ALFATH",
-      "seasons": [
-        "2026-27"
-      ]
-    },
-    {
       "source_url": "https://assets.ileague.id/uploads/images/player/PE6407.jpeg",
       "path": "/img/players/alfin-ismail-tuasalamony.jpg",
       "bytes": 45028,
@@ -233,7 +220,8 @@
       "kind": "player-photo",
       "name": "AMIR HAMZAH",
       "seasons": [
-        "2024-25"
+        "2024-25",
+        "2026-27"
       ],
       "player_ids": [
         23229996
@@ -298,6 +286,19 @@
       ],
       "player_ids": [
         22175487
+      ]
+    },
+    {
+      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE23272030.jpg",
+      "path": "/img/players/basham.jpg",
+      "bytes": 20730,
+      "width": 300,
+      "sha256": "8cfd14eaab581d09",
+      "fetched_at": "2026-12-16T09:25:47.736Z",
+      "kind": "player-photo",
+      "name": "BASHAM",
+      "seasons": [
+        "2026-27"
       ]
     },
     {
@@ -386,19 +387,6 @@
       "fetched_at": "2026-11-11T07:13:00.863Z",
       "kind": "player-photo",
       "name": "DIAZ",
-      "seasons": [
-        "2026-27"
-      ]
-    },
-    {
-      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE1619997602.jpg",
-      "path": "/img/players/didik-s.jpg",
-      "bytes": 21396,
-      "width": 300,
-      "sha256": "58d81f978830625e",
-      "fetched_at": "2026-11-16T09:25:46.139Z",
-      "kind": "player-photo",
-      "name": "DIDIK. S",
       "seasons": [
         "2026-27"
       ]
@@ -651,6 +639,19 @@
       ]
     },
     {
+      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE1717052002.jpg",
+      "path": "/img/players/irfana.jpg",
+      "bytes": 23950,
+      "width": 300,
+      "sha256": "aa2558365901ced2",
+      "fetched_at": "2026-12-16T09:25:47.797Z",
+      "kind": "player-photo",
+      "name": "IRFANA",
+      "seasons": [
+        "2026-27"
+      ]
+    },
+    {
       "source_url": "https://assets.ileague.id/uploads/images/player/PE1619998185.jpeg",
       "path": "/img/players/israel-wamiau.jpg",
       "bytes": 23430,
@@ -770,6 +771,19 @@
       ],
       "player_ids": [
         24225298
+      ]
+    },
+    {
+      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE23226298.jpg",
+      "path": "/img/players/jv-fotanaba.jpg",
+      "bytes": 22905,
+      "width": 300,
+      "sha256": "adf4c4bd8cc98fe5",
+      "fetched_at": "2026-12-16T09:25:47.772Z",
+      "kind": "player-photo",
+      "name": "JV. FOTANABA",
+      "seasons": [
+        "2026-27"
       ]
     },
     {
@@ -1065,19 +1079,6 @@
       ]
     },
     {
-      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE1613612366.jpg",
-      "path": "/img/players/o-chanigio.jpg",
-      "bytes": 20922,
-      "width": 300,
-      "sha256": "ca16b6a3365af57f",
-      "fetched_at": "2026-11-11T07:13:00.996Z",
-      "kind": "player-photo",
-      "name": "O. CHANIGIO",
-      "seasons": [
-        "2026-27"
-      ]
-    },
-    {
       "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE23283822.jpg",
       "path": "/img/players/odhi.jpg",
       "bytes": 19388,
@@ -1227,19 +1228,6 @@
       ],
       "player_ids": [
         22301916
-      ]
-    },
-    {
-      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE22301916.jpg",
-      "path": "/img/players/revaldo.jpg",
-      "bytes": 22756,
-      "width": 300,
-      "sha256": "fc3e5e1731f4bf34",
-      "fetched_at": "2026-11-11T07:13:00.856Z",
-      "kind": "player-photo",
-      "name": "REVALDO",
-      "seasons": [
-        "2026-27"
       ]
     },
     {
@@ -1404,6 +1392,19 @@
       ]
     },
     {
+      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE22181297.jpg",
+      "path": "/img/players/syarful.jpg",
+      "bytes": 18017,
+      "width": 300,
+      "sha256": "0271fbe44a0faeb8",
+      "fetched_at": "2026-12-16T09:25:47.770Z",
+      "kind": "player-photo",
+      "name": "SYARFUL",
+      "seasons": [
+        "2026-27"
+      ]
+    },
+    {
       "source_url": "https://assets.ileague.id/uploads/images/player/PE21129780.jpeg",
       "path": "/img/players/tegar-andrie-shevanton.jpg",
       "bytes": 14711,
@@ -1449,19 +1450,6 @@
       ],
       "player_ids": [
         24030231
-      ]
-    },
-    {
-      "source_url": "https://assets.ileague.id/uploads/images/player/101/29/PE24132552.jpg",
-      "path": "/img/players/wiraja.jpg",
-      "bytes": 23155,
-      "width": 300,
-      "sha256": "3dcc127abf8e67e9",
-      "fetched_at": "2026-11-11T07:13:01.042Z",
-      "kind": "player-photo",
-      "name": "WIRAJA",
-      "seasons": [
-        "2026-27"
       ]
     },
     {
@@ -1602,7 +1590,19 @@
       "kind": "team-logo",
       "name": "DONGGALA FC",
       "seasons": [
-        "2024-25",
+        "2024-25"
+      ]
+    },
+    {
+      "source_url": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
+      "path": "/img/teams/donggala-united-fc.png",
+      "bytes": 25035,
+      "width": 160,
+      "sha256": "249eb3e0b5935495",
+      "fetched_at": "2026-12-16T09:25:47.748Z",
+      "kind": "team-logo",
+      "name": "Donggala United FC",
+      "seasons": [
         "2026-27"
       ]
     },
@@ -1909,6 +1909,19 @@
       ]
     },
     {
+      "source_url": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png",
+      "path": "/img/teams/persipa-3.png",
+      "bytes": 19585,
+      "width": 160,
+      "sha256": "b9235c6749e51c7e",
+      "fetched_at": "2026-12-16T09:25:47.798Z",
+      "kind": "team-logo",
+      "name": "Persipa (-3)",
+      "seasons": [
+        "2026-27"
+      ]
+    },
+    {
       "source_url": "https://assets.ileague.id/uploads/images/logo/82/h/50/1813607788.png",
       "path": "/img/teams/persipa.png",
       "bytes": 5250,
@@ -1919,8 +1932,7 @@
       "name": "PERSIPA",
       "seasons": [
         "2024-25",
-        "2025-26",
-        "2026-27"
+        "2025-26"
       ]
     },
     {
@@ -2105,8 +2117,7 @@
       "kind": "team-logo",
       "name": "SRIWIJAYA FC",
       "seasons": [
-        "2024-25",
-        "2026-27"
+        "2024-25"
       ]
     },
     {

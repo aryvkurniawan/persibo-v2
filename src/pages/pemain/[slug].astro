@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import PlayerDetail from '../../components/PlayerDetail.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
-import { loadPlayerDetails, loadPlayers } from '../../utils/dataLoader';
+import { loadPlayerDetails, loadPlayers, findPlayerDetail } from '../../utils/dataLoader';
 import type { PlayerDetail as PlayerDetailType } from '../../types';
 
 export async function getStaticPaths() {
@@ -19,7 +19,7 @@ export async function getStaticPaths() {
   }
 
   const allPlayerDetails: PlayerDetailType[] = players.map((player) => {
-    const existingDetail = playerDetails.find(pd => pd.name === player.name);
+    const existingDetail = findPlayerDetail(playerDetails, player.name);
 
     if (existingDetail) {
       return {

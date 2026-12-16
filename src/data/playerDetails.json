@@ -3728,7 +3728,10 @@
         "cards": "/"
       }
     ],
-    "base_team": "PERSIBO Bojonegoro"
+    "base_team": "PERSIBO Bojonegoro",
+    "alias": [
+      "IRFANA"
+    ]
   },
   {
     "name": "BRAYEN PONDAAG",
@@ -4765,7 +4768,7 @@
     "scraped_at": "",
     "club": "PERSIBO Bojonegoro",
     "position": "TENGAH",
-    "age": "",
+    "age": "27",
     "country": "Indonesia",
     "jersey_number": "67",
     "photo_url": "/img/players/amir-hamzah.jpg",
@@ -6642,6 +6645,196 @@
         "appearances": "0",
         "goals": "0",
         "saves": "",
+        "cards": "/"
+      }
+    ],
+    "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "name": "JV. FOTANABA",
+    "full_name": "JUAN VARELL VALLERON FONATABA",
+    "detail_url": "https://www.ileague.id/clubs/singleplayer/liga_nusantara_2026-27/juan_varell_valleron_fonataba?token=UDg5MjYyMjMy",
+    "scraped_at": "2026-12-16T16:26:09.646618+07:00",
+    "club": "PERSIBO BOJONEGORO",
+    "position": "TENGAH",
+    "age": "19",
+    "country": "Indonesia",
+    "photo_url": "/img/players/jv-fotanaba.jpg",
+    "statistics": {
+      "appearances": 0,
+      "goals": 0,
+      "yellow_cards": 0,
+      "red_cards": 0
+    },
+    "club_history": [
+      {
+        "competition": "LIGA NUSANTARA 2026-27",
+        "year": "2026",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIBO BOJONEGORO",
+        "appearances": "0",
+        "goals": "0",
+        "saves": "",
+        "cards": "/"
+      },
+      {
+        "competition": "EPA LIGA 1 U18 2024-25",
+        "year": "2024",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSITA U18",
+        "appearances": "4",
+        "goals": "0",
+        "saves": "0",
+        "cards": "0/0"
+      },
+      {
+        "competition": "EPA LIGA 1 U16 2023-24",
+        "year": "2023",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIKABO 1973 U16",
+        "appearances": "6",
+        "goals": "0",
+        "saves": "0",
+        "cards": "0/0"
+      }
+    ],
+    "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "name": "SYARFUL",
+    "full_name": "SYARFUL MUDAWAM",
+    "detail_url": "https://www.ileague.id/clubs/singleplayer/liga_nusantara_2026-27/syarful_mudawam?token=UDc5MjE4MTIy",
+    "scraped_at": "2026-12-16T16:26:09.646618+07:00",
+    "club": "PERSIBO BOJONEGORO",
+    "position": "BELAKANG",
+    "age": "23",
+    "country": "Indonesia",
+    "photo_url": "/img/players/syarful.jpg",
+    "statistics": {
+      "appearances": 0,
+      "goals": 0,
+      "yellow_cards": 0,
+      "red_cards": 0
+    },
+    "club_history": [
+      {
+        "competition": "LIGA NUSANTARA 2025-26",
+        "year": "20225",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIKOTA KOTA TANGERANG",
+        "appearances": "14",
+        "goals": "1",
+        "saves": "",
+        "cards": "/"
+      },
+      {
+        "competition": "LIGA NUSANTARA 2026-27",
+        "year": "2026",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIBO BOJONEGORO",
+        "appearances": "7",
+        "goals": "0",
+        "saves": "",
+        "cards": "/"
+      },
+      {
+        "competition": "LIGA NUSANTARA 2026-27",
+        "year": "2026",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSINGA NGAWI",
+        "appearances": "7",
+        "goals": "0",
+        "saves": "",
+        "cards": "/"
+      },
+      {
+        "competition": "PEGADAIAN LIGA 2 2024-25",
+        "year": "2024",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSELA LAMONGAN",
+        "appearances": "1",
+        "goals": "0",
+        "saves": "0",
+        "cards": "0/0"
+      },
+      {
+        "competition": "PEGADAIAN LIGA 2 2023-24",
+        "year": "2023",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSELA LAMONGAN",
+        "appearances": "9",
+        "goals": "0",
+        "saves": "0",
+        "cards": "0/0"
+      },
+      {
+        "competition": "LIGA 2 2022-2023",
+        "year": "2022",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSELA LAMONGAN",
+        "appearances": "7",
+        "goals": "0",
+        "saves": "0",
+        "cards": "1/0"
+      }
+    ],
+    "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "name": "BASHAM",
+    "full_name": "QA'QA ZAKY BASHAM",
+    "detail_url": "https://www.ileague.id/clubs/singleplayer/liga_nusantara_2026-27/qa'qa_zaky_basham?token=UDAzMDI3MjMy",
+    "scraped_at": "2026-12-16T16:29:27.779301+07:00",
+    "club": "PERSIBO BOJONEGORO",
+    "position": "",
+    "age": "21",
+    "country": "Indonesia",
+    "photo_url": "/img/players/basham.jpg",
+    "statistics": {
+      "appearances": 0,
+      "goals": 0,
+      "yellow_cards": 0,
+      "red_cards": 0
+    },
+    "club_history": [
+      {
+        "competition": "LIGA NUSANTARA 2026-27",
+        "year": "2026",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIBO BOJONEGORO",
+        "appearances": "0",
+        "goals": "0",
+        "saves": "",
+        "cards": "/"
+      },
+      {
+        "competition": "LIGA NUSANTARA 2025-26",
+        "year": "2025",
+        "klub_url": "https://www.ileague.id",
+        "club": "RANS Nusantara FC",
+        "appearances": "4",
+        "goals": "0",
+        "saves": "",
+        "cards": "/"
+      },
+      {
+        "competition": "PNM LIGA NUSANTARA 2024-25",
+        "year": "2024",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIKAB KAB BANDUNG",
+        "appearances": "2",
+        "goals": "0",
+        "saves": "0",
+        "cards": "0/0"
+      },
+      {
+        "competition": "EPA LIGA 1 U18 2023-24",
+        "year": "2023",
+        "klub_url": "https://www.ileague.id",
+        "club": "PERSIJA JAKARTA U18",
+        "appearances": "7",
+        "goals": "0",
+        "saves": "0",
         "cards": "/"
       }
     ],

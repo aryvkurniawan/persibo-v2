@@ -138,6 +138,18 @@ export async function getPlayerPhoto(name: string): Promise<string | null> {
   return face?.photo_url ?? null;
 }
 
+/** Squad short names can differ from the profile name ("IRFANA" vs "REZA IRFANA"). */
+export function findPlayerDetail(details: PlayerDetail[], playerName: string): PlayerDetail | undefined {
+  const key = (value: string) => value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const target = key(playerName);
+  return details.find(
+    (detail) =>
+      key(detail.name) === target ||
+      (detail.full_name && key(detail.full_name) === target) ||
+      (detail.alias ?? []).some((name) => key(name) === target)
+  );
+}
+
 export function getPlayerBySlug(players: PlayerDetail[], slug: string): PlayerDetail | undefined {
   return players.find((player) => {
     const playerSlug = player.name.toLowerCase().replace(/\s+/g, '-').replace(/[^\w\-]+/g, '');

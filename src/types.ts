@@ -37,6 +37,8 @@ export interface PlayerDetail {
   photo_url?: string;
   /** Mirror of photo_url under public/img. */
   photo_local?: string;
+  /** Other names iLeague uses for this player, e.g. squad short name on profile. */
+  alias?: string[];
   statistics: {
     appearances: number;
     goals: number;
