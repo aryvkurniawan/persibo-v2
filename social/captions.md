@@ -535,6 +535,24 @@ Sabtu, 12 Desember, Gresik United vs Persibo. Kick-off 15.30 WIB di Gelora Joko 
 
 ---
 
+## 31. Poster jadwal kandang vs Putra Sang Fajar (`laga-putra-sang-fajar-kandang.png`)
+
+Kamis ini Persibo menjamu Putra Sang Fajar di Soedirman.
+
+Kick-off 15.30 WIB, Kamis 17 Desember. Laga Matchday 9 Grup B.
+
+Pertemuan pertama di Gelora Soepriadi berakhir 1-0 untuk tuan rumah, gol Komar menit 50. Putra Sang Fajar datang sebagai peringkat tiga Grup B dengan 13 poin dari tujuh laga.
+
+Jadwal dan klasemen ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+
+### Versi pendek (story / X)
+
+Kamis, 17 Desember, Persibo vs Putra Sang Fajar. Kick-off 15.30 WIB di Soedirman, Matchday 9 Grup B. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
