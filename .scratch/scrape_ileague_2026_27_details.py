@@ -10,12 +10,14 @@ Statistics stay 0: the 2026-27 season has not started, and derive-player-stats o
 runs over 2024-25 / 2025-26 match details.
 
 Run: python .scratch/scrape_ileague_2026_27_details.py
+     python .scratch/scrape_ileague_2026_27_details.py --refresh   # refresh all squad profiles
 """
 
 import json
 import re
 import sys
 import time
+from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
@@ -38,6 +40,9 @@ def clean(text):
 
 def get(url):
     last = None
+    # Some player slugs contain an apostrophe ("qa'qa_zaky_basham"); iLeague
+    # rejects the raw character with HTTP 400.
+    url = url.replace("'", "%27")
     for attempt in range(4):
         try:
             r = requests.get(url, headers={"User-Agent": UA}, timeout=60)
@@ -146,10 +151,97 @@ def backfill_positions(details, players):
     return filled
 
 
+def fix_transfer_rows(history):
+    """iLeague copies a transferred player's season total onto every club row
+    for the same competition. Keep the previous club row and zero the Persibo
+    row; match data will fill Persibo's real figures later if he plays."""
+    groups = defaultdict(list)
+    for row in history:
+        groups[(row.get("competition"), row.get("year"))].append(row)
+    out = []
+    for (_, _), rows in groups.items():
+        clubs = {norm(r.get("club")) for r in rows}
+        if len(rows) < 2 or len(clubs) < 2:
+            out.extend(rows)
+            continue
+        persibo = [r for r in rows if "PERSIBO" in (r.get("club") or "").upper()]
+        others = [r for r in rows if "PERSIBO" not in (r.get("club") or "").upper()]
+        if persibo and others:
+            for r in others[:1]:
+                out.append(r)
+            for r in persibo:
+                r["appearances"] = "0"
+                r["goals"] = "0"
+                r["cards"] = "/"
+                out.append(r)
+        else:
+            out.append(rows[0])
+    return out
+
+
+def refresh_details(players, details, now):
+    """Re-scrape every current squad member's profile and club history."""
+    updated, failed = 0, []
+    for i, player in enumerate(players, 1):
+        short = player["name"]
+        url = player.get("detail_url") or ""
+        if not url:
+            failed.append((short, "no detail_url"))
+            continue
+        try:
+            html = get(url)
+            soup = BeautifulSoup(html, "html.parser")
+        except Exception as exc:  # noqa: BLE001
+            failed.append((short, str(exc)))
+            print(f"  [{i}/{len(players)}] GAGAL {short}: {exc}")
+            continue
+        fields = profile_fields(soup)
+        history = fix_transfer_rows(history_rows(soup))
+        full = fields["full_name"] or short
+        keys = {norm(short), norm(full)}
+        detail = next(
+            (
+                p for p in details
+                if norm(p["name"]) in keys
+                or norm(p.get("full_name") or "") in keys
+                or any(norm(a) in keys for a in p.get("alias") or [])
+            ),
+            None,
+        )
+        if not detail:
+            failed.append((short, "profil belum ada"))
+            continue
+        if full:
+            detail["full_name"] = full
+        for field in ("club", "position", "age", "country"):
+            if fields.get(field):
+                detail[field] = fields[field]
+        if history:
+            detail["club_history"] = history
+        if short != detail["name"] and norm(short) != norm(detail.get("full_name") or "") and short not in (detail.get("alias") or []):
+            detail.setdefault("alias", [])
+            if short not in detail["alias"]:
+                detail["alias"].append(short)
+        detail["scraped_at"] = now
+        updated += 1
+        print(f"  [{i}/{len(players)}] {short:<16} {len(history)} riwayat")
+        time.sleep(0.2)
+    DETAILS.write_text(json.dumps(details, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"\nrefresh {updated} profil, gagal {len(failed)}")
+    for name, reason in failed:
+        print(f"  gagal: {name} ({reason})")
+    if failed:
+        sys.exit(1)
+
+
 def main():
     now = datetime.now().astimezone().isoformat()
     players = json.loads(PLAYERS.read_text(encoding="utf-8"))
     details = json.loads(DETAILS.read_text(encoding="utf-8"))
+
+    if "--refresh" in sys.argv:
+        refresh_details(players, details, now)
+        return
 
     known = set()
     for p in details:

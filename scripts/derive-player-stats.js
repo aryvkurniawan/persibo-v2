@@ -64,7 +64,9 @@ function deriveSeason(season) {
       const lineup = match.lineups?.[side];
       if (!lineup) continue;
 
+      const lineupNames = new Map();
       for (const player of lineup.starting_xi || []) {
+        lineupNames.set(key(player.name), player.name);
         const row = bucket(player.name);
         row.appearances += 1;
         if (player.position) row.position = player.position;
@@ -74,18 +76,35 @@ function deriveSeason(season) {
       // otherwise he keeps the scraped figure that counts bench listings as games
       // (OBY read 3 for a season he did not play).
       for (const player of lineup.substitutes || []) {
+        lineupNames.set(key(player.name), player.name);
         const row = bucket(player.name);
         if (player.position) row.position = player.position;
         if (player.substitution_minutes?.length) row.appearances += 1;
       }
 
+      // Events spell full names ("IQBAL TRI SAPUTRA"), lineups use short ones
+      // ("IQBAL"); fold the event back into the lineup bucket and ignore
+      // substitutions, whose "A -> B" strings are not player names.
+      const eventBucket = (name) => {
+        const ek = key(name);
+        let matchKey = '';
+        for (const lk of lineupNames.keys()) {
+          if (lk.length > 2 && ek.startsWith(lk) && lk.length > matchKey.length) matchKey = lk;
+        }
+        return bucket(matchKey ? lineupNames.get(matchKey) : name);
+      };
+
       for (const event of match.events || []) {
         if (key(event.team || '') !== key(match[side])) continue;
         const type = key(event.type || '');
-        const row = bucket(event.player);
-        if (type.includes('GOAL') && !event.own_goal) row.goals += 1;
-        else if (type.includes('YELLOW')) row.yellow += 1;
-        else if (type.includes('RED')) row.red += 1;
+        const isGoal = type.includes('GOAL') && !event.own_goal;
+        const isYellow = type.includes('YELLOW');
+        const isRed = type.includes('RED');
+        if (!isGoal && !isYellow && !isRed) continue;
+        const row = eventBucket(event.player);
+        if (isGoal) row.goals += 1;
+        else if (isYellow) row.yellow += 1;
+        else if (isRed) row.red += 1;
       }
     }
   }
