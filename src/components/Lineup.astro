@@ -8,7 +8,7 @@ interface Props {
   isHome: boolean;
 }
 
-const { lineup, teamName, isHome } = Astro.props;
+const { lineup, teamName } = Astro.props;
 const players = await loadPlayers();
 
 // Filter out invalid players (those with weird names or jersey numbers)
@@ -92,7 +92,7 @@ const positionOrder = ['Penjaga Gawang', 'Belakang', 'Gelandang', 'Penyerang', '
         if (playersInPosition.length === 0) return null;
 
         return (
-          <div key={position}>
+          <div>
             <p class="mb-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-white/30">{position}</p>
             <div class="grid grid-cols-1 gap-1 sm:grid-cols-2">
               {playersInPosition.map((player) => {

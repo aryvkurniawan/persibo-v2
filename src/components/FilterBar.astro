@@ -1,10 +1,9 @@
 ---
 interface Props {
   positions?: string[];
-  onFilterChange?: string;
 }
 
-const { positions = ['P. GAWANG', 'BELAKANG', 'TENGAH', 'DEPAN'], onFilterChange = 'handleFilterChange' } = Astro.props;
+const { positions = ['P. GAWANG', 'BELAKANG', 'TENGAH', 'DEPAN'] } = Astro.props;
 ---
 
 <div class="border border-white/12 bg-[#0c0b0f] p-4">

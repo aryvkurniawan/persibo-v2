@@ -6,7 +6,7 @@ interface Props {
   type?: 'article' | 'player' | 'match';
 }
 
-const { url, title, description = '', type = 'article' } = Astro.props;
+const { url, title, description = '' } = Astro.props;
 const pageUrl = url || Astro.url.href;
 const shareText = description ? `${title} - ${description}` : title;
 const encodedUrl = encodeURIComponent(pageUrl);

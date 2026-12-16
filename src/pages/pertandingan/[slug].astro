@@ -45,7 +45,6 @@ const [homeScore, awayScore] = fixture.score ? fixture.score.split(':') : ['', '
 const matchState = isCompleted ? `Skor ${fixture.score}` : `Jadwal ${fixture.time}`;
 const persiboWon = isCompleted && (parseInt(homeScore) > parseInt(awayScore) ? isPersiboHome : (parseInt(awayScore) > parseInt(homeScore) ? isPersiboAway : false));
 const persiboLost = isCompleted && (parseInt(homeScore) < parseInt(awayScore) ? isPersiboHome : (parseInt(awayScore) < parseInt(homeScore) ? isPersiboAway : false));
-const isDraw = isCompleted && homeScore === awayScore;
 
 const homeTeamLogo = isPersiboHome ? '/logo-64.png' : (getTeamLogo(teams, fixture.home_team) || null);
 const awayTeamLogo = isPersiboAway ? '/logo-64.png' : (getTeamLogo(teams, fixture.away_team) || null);

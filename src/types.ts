@@ -20,6 +20,8 @@ export interface Player {
   team_url: string;
   detail_url: string;
   photo_url?: string;
+  /** Mirror of photo_url under public/img. */
+  photo_local?: string;
   scraped_at: string;
 }
 
@@ -33,6 +35,8 @@ export interface PlayerDetail {
   age: string;
   country: string;
   photo_url?: string;
+  /** Mirror of photo_url under public/img. */
+  photo_local?: string;
   statistics: {
     appearances: number;
     goals: number;

@@ -46,8 +46,6 @@ const totalSaves = chartData.reduce((sum, d) => sum + d.saves, 0);
 const totalYellowCards = chartData.reduce((sum, d) => sum + (d.cards[0] || 0), 0);
 const totalRedCards = chartData.reduce((sum, d) => sum + (d.cards[1] || 0), 0);
 
-// Calculate assists (estimated from club history if available)
-const assists = 0; // Will be populated if data available
 ---
 
 {hasHistory && (

@@ -1,11 +1,7 @@
 import sharp from 'sharp';
 import { readdir, stat } from 'fs/promises';
-import { join, extname, dirname } from 'path';
+import { join, extname } from 'path';
 import { existsSync, renameSync } from 'fs';
-import { fileURLToPath } from 'url';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
 
 const PUBLIC_DIR = './public';
 const IMAGE_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.webp'];

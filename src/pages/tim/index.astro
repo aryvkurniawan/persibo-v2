@@ -171,7 +171,7 @@ const nextMatchday = next ? fixtures.findIndex((f) => f.match_url === next.match
         <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] uppercase tracking-[0.14em] text-white/30">
           <span>{players.length} pemain</span>
           <span class="text-white/15">·</span>
-          {Object.entries(byPosition).map(([position, count], index) => (
+          {Object.entries(byPosition).map(([position, count]) => (
             <span>{position} <span class="text-white/50">{count}</span></span>
           ))}
           <a href="/pemain" class="ml-2 font-bold text-primary hover:text-primary/80">Semua pemain →</a>

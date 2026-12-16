@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import PlayerDetail from '../../components/PlayerDetail.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
-import { loadPlayerDetails, loadPlayers, getPlayerDetailWithPhoto } from '../../utils/dataLoader';
+import { loadPlayerDetails, loadPlayers } from '../../utils/dataLoader';
 import type { PlayerDetail as PlayerDetailType } from '../../types';
 
 export async function getStaticPaths() {

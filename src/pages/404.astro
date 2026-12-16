@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+---
+
+<Layout
+  title="404 - Halaman Tidak Ditemukan | PERSIBO Bojonegoro"
+  description="Alamat yang Anda buka tidak ada di persibo.com. Kembali ke beranda untuk jadwal, hasil, dan klasemen PERSIBO Bojonegoro."
+>
+  <div class="mx-auto max-w-7xl px-4 py-8 lg:px-8 lg:py-12">
+    <PageHeader
+      label="404"
+      title="Halaman tidak ditemukan"
+      description="Alamat ini tidak ada, mungkin tautannya sudah berubah atau salah tulis. Jadwal, hasil, dan klasemen tetap ada di beranda."
+    />
+    <a
+      href="/"
+      class="mt-8 inline-flex items-center gap-2 border border-primary px-3 py-2 text-[10px] font-bold uppercase tracking-[0.18em] text-primary transition-colors hover:bg-primary hover:text-[#08070a]"
+    >
+      Kembali ke beranda
+    </a>
+  </div>
+</Layout>

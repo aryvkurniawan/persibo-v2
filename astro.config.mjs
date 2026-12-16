@@ -15,10 +15,6 @@ export default defineConfig({
     assets: '_assets',
   },
   vite: {
-    css: {
-      // Optimize CSS loading
-      devSourcemap: false,
-    },
     build: {
       cssCodeSplit: false, // Reduce CSS chunks to minimize dependency chain
       cssMinify: true,

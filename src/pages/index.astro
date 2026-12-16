@@ -23,7 +23,9 @@ const persibo = getPersiboStanding(standings);
 const group = persibo?.group ?? 'B';
 const groupStandings = getStandingsByGroup(standings, group);
 const scheduled = getScheduledFixtures(fixtures);
-const next = scheduled[0] ?? null;
+// A stale SCHEDULED status must not resurrect a played match as "next" (12 Dec 2026 did).
+const nowMs = Date.now();
+const next = scheduled.find((f) => !f.kickoff_iso || Date.parse(f.kickoff_iso) > nowMs) ?? null;
 const completed = getCompletedFixtures(fixtures);
 const last = [...completed].sort((a, b) => (a.kickoff_iso ?? a.date).localeCompare(b.kickoff_iso ?? b.date)).pop() ?? null;
 // LastMatchCard consumes Friendly-shaped data; adapt the official fixtures to it.
@@ -54,7 +56,8 @@ const homeCount = fixtures.filter((fixture) => fixture.home_team.toUpperCase().i
 const awayCount = fixtures.length - homeCount;
 const eventSource = next?.kickoff_iso ? next : null;
 const siteOrigin = (Astro.site || Astro.url.origin).toString().replace(/\/+$/, '');
-const eventEnd = eventSource ? new Date(Date.parse(eventSource.kickoff_iso) + 7200000).toISOString() : '';
+const eventKickoff = eventSource?.kickoff_iso;
+const eventEnd = eventKickoff ? new Date(Date.parse(eventKickoff) + 7200000).toISOString() : '';
 
 const [nextDay, nextMonth, nextYear] = next ? next.date.replace(/^[^,]+,\s*/, '').split(' ') : ['--', '---', '----'];
 const nextWeekday = next ? getWeekday(next.date) : '';

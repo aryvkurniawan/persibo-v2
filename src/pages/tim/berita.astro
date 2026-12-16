@@ -111,9 +111,8 @@ const articles = [
           <div class="relative aspect-[16/9] w-full overflow-hidden bg-[#161318]">
             {article.video ? (
               <>
-                <video class="h-full w-full object-cover opacity-85" muted playsinline preload="metadata">
-                  <source src="/video/launching-2025.mp4#t=0.5" type="video/mp4" />
-                </video>
+                {/* Poster frame only; the 15.7MB video itself loads on the article page. */}
+                <img src="/img/launching-2025-poster.jpg" alt="" class="h-full w-full object-cover opacity-85" loading="lazy" />
                 <div class="absolute inset-0 flex items-center justify-center">
                   <span class="material-symbols-outlined text-5xl text-white/80">play_circle</span>
                 </div>

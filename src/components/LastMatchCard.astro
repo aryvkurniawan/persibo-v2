@@ -31,6 +31,7 @@ const outcomeClass =
       ? 'border-red-500/40 text-red-400'
       : 'border-yellow-500/40 text-yellow-400';
 
+const ticketTiers = match.ticket_tiers ?? [];
 const persiboText = played ? persiboScore : '-';
 const oppText = played ? opponentScore : '-';
 const dateText = match.date ? formatDateLong(match.date_label) : match.date_label;
@@ -93,9 +94,9 @@ const Tag = href ? 'a' : 'article';
           <span class="material-symbols-outlined text-[13px] leading-none">location_on</span>
           <span class="min-w-0">{match.venue}</span>
         </p>
-        {(match.ticket_tiers?.length ?? 0) > 0 && (
+        {ticketTiers.length > 0 && (
           <p class="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white/45">
-            {match.ticket_tiers.map((tier) => (
+            {ticketTiers.map((tier) => (
               <span>{tier.name} <span class="text-white/80">Rp{tier.price.toLocaleString('id-ID')}</span></span>
             ))}
           </p>

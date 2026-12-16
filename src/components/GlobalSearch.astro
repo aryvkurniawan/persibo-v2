@@ -143,11 +143,24 @@ const uniqueId = `search-${Math.random().toString(36).substr(2, 9)}`;
         .map(result => result.item);
     }
     
-    // Highlight search terms
+    // Escape a value before it goes into innerHTML or an attribute.
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Highlight search terms; text and query are both escaped first so a
+    // scraped name containing markup can never become live HTML.
     function highlightText(text, query) {
-      if (!query) return text;
-      const regex = new RegExp(`(${query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
-      return text.replace(regex, '<mark class="bg-primary/30 text-primary font-medium">$1</mark>');
+      const safeText = escapeHtml(text);
+      if (!query) return safeText;
+      const safeQuery = escapeHtml(query).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${safeQuery})`, 'gi');
+      return safeText.replace(regex, '<mark class="bg-primary/30 text-primary font-medium">$1</mark>');
     }
     
     // Initialize a single search instance
@@ -224,21 +237,21 @@ const uniqueId = `search-${Math.random().toString(36).substr(2, 9)}`;
           
           grouped[category].slice(0, 5).forEach(item => {
             const hasUrl = item.url && item.url !== 'null';
-            const escapedTitle = (item.title || '').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            const escapedTitle = escapeHtml(item.title || '');
             
             html += `
               <a
                 id="${searchId}-option-${optionIndex++}"
                 role="option"
                 aria-selected="false"
-                href="${hasUrl ? item.url : '#'}"
+                href="${hasUrl ? escapeHtml(item.url) : '#'}"
                 class="block p-3 transition-colors hover:bg-white/5 ${!hasUrl ? 'cursor-not-allowed opacity-60' : ''}"
                 ${hasUrl ? '' : 'onclick="return false;"'}
               >
                 <div class="flex items-start gap-3">
                   ${item.image ? `
                     <img
-                      src="${item.image}"
+                      src="${escapeHtml(item.image)}"
                       alt="${escapedTitle}"
                       class="h-9 w-9 flex-shrink-0 object-contain"
                       loading="lazy"
@@ -252,7 +265,7 @@ const uniqueId = `search-${Math.random().toString(36).substr(2, 9)}`;
                   `}
                   <div class="min-w-0 flex-1">
                     <h4 class="mb-1 line-clamp-1 text-sm font-semibold text-white search-result-title" data-title="${escapedTitle}"></h4>
-                    <p class="line-clamp-1 text-[10px] uppercase tracking-[0.12em] text-white/35">${item.subtitle || ''}</p>
+                    <p class="line-clamp-1 text-[10px] uppercase tracking-[0.12em] text-white/35">${escapeHtml(item.subtitle || '')}</p>
                   </div>
                 </div>
               </a>
