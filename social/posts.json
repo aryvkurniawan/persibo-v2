@@ -450,7 +450,7 @@
     "hs": "0",
     "as": "1",
     "scorers": [
-      { "minute": "40'", "player": "JOHAN", "team": "Putra Sang Fajar" }
+      { "minute": "41'", "player": "RIO VALENTINO (OG)", "team": "Putra Sang Fajar" }
     ]
   },
   {
@@ -464,9 +464,9 @@
     "hs": "2",
     "as": "1",
     "scorers": [
-      { "minute": "40'", "player": "JOHAN", "team": "Putra Sang Fajar" },
-      { "minute": "62'", "player": "AMIR HAMZAH", "team": "Persibo" },
-      { "minute": "68'", "player": "IQBAL", "team": "Persibo" }
+      { "minute": "41'", "player": "RIO VALENTINO (OG)", "team": "Putra Sang Fajar" },
+      { "minute": "63'", "player": "AMIR HAMZAH", "team": "Persibo" },
+      { "minute": "68'", "player": "M. SYAHRIL", "team": "Persibo" }
     ]
   },
   {
@@ -657,6 +657,26 @@
         { "label": "Tembakan ke gawang", "home": 4, "away": 5 },
         { "label": "Tembakan meleset", "home": 6, "away": 10 },
         { "label": "Kartu kuning", "home": 1, "away": 3 }
+      ]
+    }
+  },
+  {
+    "out": "stats-putra-sang-fajar-kandang",
+    "mode": "stats",
+    "date": "17 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PUTRA SANG FAJAR FC",
+    "md": 9,
+    "hs": "2",
+    "as": "1",
+    "stats": {
+      "rows": [
+        { "label": "Serangan", "home": 127, "away": 92 },
+        { "label": "Serangan berbahaya", "home": 110, "away": 49 },
+        { "label": "Penguasaan bola", "home": 64, "away": 36, "suffix": "%" },
+        { "label": "Tembakan ke gawang", "home": 8, "away": 4 },
+        { "label": "Tembakan meleset", "home": 13, "away": 6 },
+        { "label": "Kartu kuning", "home": 4, "away": 2 }
       ]
     }
   },

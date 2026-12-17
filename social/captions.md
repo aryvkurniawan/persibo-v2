@@ -295,7 +295,7 @@ Putra Sang Fajar vs Persibo, Kamis 26 November, kick-off 15.30 WIB di Stadion Ge
 
 Susunan lengkap dan perangkat laga ada di persibo.com.
 
-#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #LigaNusantara #PutraSangFajar
 
 ### Versi pendek (story / X)
 
@@ -323,21 +323,21 @@ Hasil akhir: Putra Sang Fajar 1-0 Persibo. Gol KOMAR menit 50. Persibo belum men
 
 ## 19. Poster klasemen Grup B (`klasemen-grup-b.png`)
 
-Gresik United masih di puncak Grup B. 16 poin dari 8 laga, belum pernah kalah.
+Gresik United makin jauh di puncak Grup B. 19 poin dari 9 laga, belum pernah kalah: lima menang, empat seri.
 
-Putra Sang Fajar menyamakan poin, juga 16 dari 8 laga, setelah menang 2-0 atas Persipa, 13 Desember. Selisih gol yang menahan mereka di peringkat 2.
+Putra Sang Fajar tetap di peringkat 2 dengan 16 poin setelah kalah 1-2 dari Persibo di Bojonegoro, 17 Desember. Persika di peringkat 3 dengan 15 poin.
 
-Persiba Bantul di peringkat 4 dengan 11 poin, berselisih dua poin dari Persika di peringkat 3 dengan 14 poin. Persibo di peringkat 5 dengan 9 poin dari 8 laga.
+Persibo naik ke peringkat 4 dengan 12 poin, lewat Persiba Bantul yang tertahan di 11 poin. Sembilan laga: tiga menang, tiga seri, tiga kalah, selisih gol nol.
 
-Persibangga 8 poin, Persinga 6 poin, Persipa paling bawah dengan 3 poin setelah potongan poin.
+Persinga naik ke peringkat 6 dengan 9 poin, lewat Persibangga yang tetap 8 poin. Persipa paling bawah dengan 4 poin setelah potongan poin.
 
-Berikutnya Persibo menjamu Putra Sang Fajar di Stadion Letjen H. Soedirman, Kamis 17 Desember, kick-off 15.30 WIB. Klasemen lengkap tiap hari di persibo.com.
+Berikutnya Persibo tandang ke Persiba Bantul, Minggu 20 Desember, kick-off 15.30 WIB. Klasemen lengkap tiap hari di persibo.com.
 
 #Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
 
 ### Versi pendek (story / X)
 
-Gresik United memuncaki Grup B dengan 16 poin, disusul Putra Sang Fajar juga 16 poin setelah menang 2-0 atas Persipa, 13 Desember. Persibo peringkat 5 dengan 9 poin. Berikutnya menjamu Putra Sang Fajar, 17 Desember. persibo.com
+Gresik United memuncaki Grup B dengan 19 poin dari 9 laga, belum pernah kalah. Persibo naik ke peringkat 4 dengan 12 poin setelah menang 2-1 atas Putra Sang Fajar. Berikutnya tandang ke Persiba Bantul, 20 Desember. persibo.com
 
 ---
 
@@ -547,7 +547,7 @@ Pertemuan pertama di Gelora Soepriadi berakhir 1-0 untuk tuan rumah, gol Komar m
 
 Jadwal dan klasemen ada di persibo.com.
 
-#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #LigaNusantara #PutraSangFajar
 
 ### Versi pendek (story / X)
 
@@ -565,7 +565,7 @@ Kamis, 17 Desember, Persibo menjamu Putra Sang Fajar di Stadion Letjen H. Soedir
 
 Susunan lengkap dan perangkat laga ada di persibo.com.
 
-#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #LigaNusantara #PutraSangFajar
 
 ### Versi pendek (story / X)
 
@@ -577,7 +577,7 @@ Fuad, Syarful, dan Amir Hamzah masuk XI, Angger tak masuk daftar. Persibo vs Put
 
 Babak pertama selesai: Persibo 0-1 Putra Sang Fajar.
 
-Johan mencetak gol menit 40. Skor bertahan sampai turun minum.
+Gol bunuh diri Rio Valentino menit 41 membuat Persibo tertinggal. Skor bertahan sampai turun minum.
 
 Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 9 Grup B. Jalannya pertandingan dan klasemen ada di persibo.com.
 
@@ -585,7 +585,7 @@ Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 9 Grup B. Jalannya per
 
 ### Versi pendek (story / X)
 
-Turun minum: Persibo 0-1 Putra Sang Fajar. Johan menit 40. persibo.com
+Turun minum: Persibo 0-1 Putra Sang Fajar. Gol bunuh diri Rio Valentino menit 41. persibo.com
 
 ---
 
@@ -593,17 +593,37 @@ Turun minum: Persibo 0-1 Putra Sang Fajar. Johan menit 40. persibo.com
 
 Persibo 2-1 Putra Sang Fajar.
 
-Tertinggal lebih dulu lewat gol Johan menit 40, Persibo bangkit di babak kedua. Amir Hamzah menyamakan skor menit 62, Iqbal memastikan tiga poin menit 68.
+Tertinggal lebih dulu lewat gol bunuh diri Rio Valentino menit 41, Persibo bangkit di babak kedua. Amir Hamzah menyamakan skor menit 63, M. Syahril memastikan tiga poin menit 68.
 
 Tiga poin di Stadion Letjen H. Soedirman. Balas kekalahan 0-1 di pertemuan pertama di Gelora Soepriadi bulan lalu.
 
 Susunan, jalannya laga, dan klasemen lengkap ada di persibo.com.
 
-#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #LigaNusantara #PutraSangFajar
 
 ### Versi pendek (story / X)
 
-Hasil akhir: Persibo 2-1 Putra Sang Fajar. Johan menit 40, Amir Hamzah menit 62, Iqbal menit 68. Comeback di kandang! persibo.com
+Hasil akhir: Persibo 2-1 Putra Sang Fajar. Rio Valentino (OG) menit 41, Amir Hamzah menit 63, M. Syahril menit 68. Comeback di kandang! persibo.com
+
+---
+
+## 35. Poster statistik kandang vs Putra Sang Fajar (`stats-putra-sang-fajar-kandang.png`)
+
+Angka di balik comeback 2-1 itu.
+
+Persibo mencatat 127 serangan lawan 92. Serangan berbahaya 110 berbanding 49, penguasaan bola 64 persen lawan 36 persen.
+
+Total tembakan 21-10: tembakan ke gawang 8-4, tembakan meleset 13-6. Tendangan sudut 9-2, kartu kuning 4-2.
+
+Tertinggal 0-1 di babak pertama lewat gol bunuh diri Rio Valentino menit 41, Persibo membalas lewat Amir Hamzah menit 63 dan M. Syahril menit 68. Tiga poin tetap di Bojonegoro.
+
+Angka pertandingan: AiScore, dibandingkan dengan match report iLeague. Skor dan klasemen tiap hari di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #LigaNusantara #PutraSangFajar
+
+### Versi pendek (story / X)
+
+Persibo 2-1 Putra Sang Fajar. Serangan 127-92, berbahaya 110-49, penguasaan bola 64-36, total tembakan 21-10. Angka: AiScore & match report iLeague. persibo.com
 
 ---
 
