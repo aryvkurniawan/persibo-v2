@@ -454,6 +454,22 @@
     ]
   },
   {
+    "out": "hasil-putra-sang-fajar-kandang",
+    "mode": "hasil",
+    "date": "17 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PUTRA SANG FAJAR FC",
+    "venue": "Stadion Letjen H. Soedirman",
+    "md": 9,
+    "hs": "2",
+    "as": "1",
+    "scorers": [
+      { "minute": "40'", "player": "JOHAN", "team": "Putra Sang Fajar" },
+      { "minute": "62'", "player": "AMIR HAMZAH", "team": "Persibo" },
+      { "minute": "68'", "player": "IQBAL", "team": "Persibo" }
+    ]
+  },
+  {
     "out": "stats-persipa",
     "mode": "stats",
     "date": "13 November 2026",

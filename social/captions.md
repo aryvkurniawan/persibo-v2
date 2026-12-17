@@ -589,6 +589,24 @@ Turun minum: Persibo 0-1 Putra Sang Fajar. Johan menit 40. persibo.com
 
 ---
 
+## 34. Poster hasil akhir kandang vs Putra Sang Fajar (`hasil-putra-sang-fajar-kandang.png`)
+
+Persibo 2-1 Putra Sang Fajar.
+
+Tertinggal lebih dulu lewat gol Johan menit 40, Persibo bangkit di babak kedua. Amir Hamzah menyamakan skor menit 62, Iqbal memastikan tiga poin menit 68.
+
+Tiga poin di Stadion Letjen H. Soedirman. Balas kekalahan 0-1 di pertemuan pertama di Gelora Soepriadi bulan lalu.
+
+Susunan, jalannya laga, dan klasemen lengkap ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+
+### Versi pendek (story / X)
+
+Hasil akhir: Persibo 2-1 Putra Sang Fajar. Johan menit 40, Amir Hamzah menit 62, Iqbal menit 68. Comeback di kandang! persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
