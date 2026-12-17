@@ -311,6 +311,49 @@
     ]
   },
   {
+    "out": "lineup-putra-sang-fajar-kandang",
+    "mode": "lineup",
+    "date": "17 Desember 2026",
+    "home": "PERSIBO Bojonegoro",
+    "away": "PUTRA SANG FAJAR FC",
+    "venue": "Stadion Letjen H. Soedirman",
+    "md": 9,
+    "formation": "4-3-1-2",
+    "coach": "I Putu Gede Swi Santoso",
+    "xi": [
+      { "no": 20, "name": "Diaz", "pos": "KIP" },
+      { "no": 13, "name": "Rangga", "pos": "BEK" },
+      { "no": 18, "name": "M. Syahril", "pos": "BEK" },
+      { "no": 26, "name": "Rio Valentino (C)", "pos": "BEK" },
+      { "no": 67, "name": "Amir Hamzah", "pos": "BEK" },
+      { "no": 12, "name": "Fuad", "pos": "GEL" },
+      { "no": 10, "name": "Iqbal", "pos": "GEL" },
+      { "no": 49, "name": "Syarful", "pos": "GEL" },
+      { "no": 6, "name": "Shevanton", "pos": "GEL" },
+      { "no": 27, "name": "Romeo", "pos": "PEN" },
+      { "no": 58, "name": "Adi Purnama", "pos": "PEN" }
+    ],
+    "lines": [
+      { "label": "Penyerang", "players": [27, 58] },
+      { "label": "Gelandang", "players": [6] },
+      { "label": "Gelandang", "players": [10, 12, 49] },
+      { "label": "Bek", "players": [13, 18, 26, 67] },
+      { "label": "Kiper", "players": [20] }
+    ],
+    "subs": [
+      { "no": 14, "name": "A. Fernandi" },
+      { "no": 7, "name": "Sehabudin" },
+      { "no": 11, "name": "Rifaldi" },
+      { "no": 16, "name": "Irfana" },
+      { "no": 17, "name": "JV. Fotanaba" },
+      { "no": 21, "name": "Basham" },
+      { "no": 23, "name": "Dios D. A" },
+      { "no": 34, "name": "Kafka" },
+      { "no": 76, "name": "Jojo" },
+      { "no": 77, "name": "Putra Chaniago" }
+    ]
+  },
+  {
     "out": "hasil-persiba-babak1",
     "mode": "hasil",
     "babak": "1",

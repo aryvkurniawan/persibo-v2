@@ -555,6 +555,24 @@ Kamis, 17 Desember, Persibo vs Putra Sang Fajar. Kick-off 15.30 WIB di Soedirman
 
 ---
 
+## 32. Poster lineup kandang Putra Sang Fajar (`lineup-putra-sang-fajar-kandang.png`)
+
+Tiga nama masuk XI.
+
+Fuad, Syarful, dan Amir Hamzah menggantikan Angger, Rifaldi, dan Dios D. A. Angger tidak masuk daftar 21; ban kapten pindah ke lengan Rio Valentino. Formasi bergeser ke 4-3-1-2: Shevanton di belakang Romeo dan Adi Purnama, Diaz tetap di bawah mistar.
+
+Kamis, 17 Desember, Persibo menjamu Putra Sang Fajar di Stadion Letjen H. Soedirman, kick-off 15.30 WIB. Matchday 9 Grup B, balasan setelah kalah 0-1 di Gelora Soepriadi bulan lalu.
+
+Susunan lengkap dan perangkat laga ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PutraSangFajar
+
+### Versi pendek (story / X)
+
+Fuad, Syarful, dan Amir Hamzah masuk XI, Angger tak masuk daftar. Persibo vs Putra Sang Fajar, Kamis 17 Desember, 15.30 WIB di Soedirman. Formasi 4-3-1-2, Rio Valentino kapten. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
