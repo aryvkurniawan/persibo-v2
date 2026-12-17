@@ -573,6 +573,22 @@ Fuad, Syarful, dan Amir Hamzah masuk XI, Angger tak masuk daftar. Persibo vs Put
 
 ---
 
+## 33. Poster hasil babak 1 vs Putra Sang Fajar (`hasil-putra-sang-fajar-babak1.png`)
+
+Babak pertama selesai: Persibo 0-1 Putra Sang Fajar.
+
+Johan mencetak gol menit 40. Skor bertahan sampai turun minum.
+
+Laga berlangsung di Stadion Letjen H. Soedirman, Matchday 9 Grup B. Jalannya pertandingan dan klasemen ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
+
+### Versi pendek (story / X)
+
+Turun minum: Persibo 0-1 Putra Sang Fajar. Johan menit 40. persibo.com
+
+---
+
 ## Catatan
 
 - Jangan pakai kata "resmi", "official", atau "rebranding" — situs ini penggemar.
