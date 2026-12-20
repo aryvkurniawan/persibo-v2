@@ -1315,5 +1315,438 @@
     },
     "kickoff_time": "15:30",
     "base_team": "PERSIBO Bojonegoro"
+  },
+  {
+    "match_url": "https://www.ileague.id/result/detail/LIGA_NUSANTARA_2026-27/2026-12-20/PERSIBA_BANTUL/PERSIBO_BOJONEGORO",
+    "scraped_at": "2026-12-20",
+    "date": "20 Desember 2026",
+    "venue": "SULTAN AGUNG",
+    "home_team": "PERSIBA BANTUL",
+    "away_team": "PERSIBO BOJONEGORO",
+    "score": "2:1",
+    "home_score": 2,
+    "away_score": 1,
+    "attendance": 1715,
+    "lineups": {
+      "home_team": {
+        "starting_xi": [
+          {
+            "name": "MOHAMMAD FEBRYANSYAH REFYAN SANUSI",
+            "jersey_number": 20,
+            "position": "Penjaga Gawang"
+          },
+          {
+            "name": "WIGANDA PRADIKA",
+            "jersey_number": 3,
+            "position": "Belakang",
+            "substitution_minutes": [
+              58
+            ]
+          },
+          {
+            "name": "ANTONI PUTRO NUGROHO",
+            "jersey_number": 7,
+            "position": "Penyerang",
+            "captain": true
+          },
+          {
+            "name": "ALDITO DAFFA QUARISMA",
+            "jersey_number": 11,
+            "position": "Gelandang"
+          },
+          {
+            "name": "MUH ARSIL ANAS",
+            "jersey_number": 14,
+            "position": "Gelandang",
+            "substitution_minutes": [
+              45
+            ]
+          },
+          {
+            "name": "FACHRIZAL AHNAF MAULANA",
+            "jersey_number": 16,
+            "position": "Belakang"
+          },
+          {
+            "name": "RISKY DWIYAN APRILYANTO",
+            "jersey_number": 17,
+            "position": "Gelandang"
+          },
+          {
+            "name": "MUHAMMAD AULIA WIRAWAN",
+            "jersey_number": 18,
+            "position": "Belakang",
+            "substitution_minutes": [
+              88
+            ]
+          },
+          {
+            "name": "MUHAMMAD IQBAL DALIMUNTHE",
+            "jersey_number": 73,
+            "position": "Penyerang",
+            "cards": [
+              "yellow",
+              "yellow"
+            ],
+            "substitution_minutes": [
+              77
+            ]
+          },
+          {
+            "name": "SANDI ARTA SAMOSIR",
+            "jersey_number": 77,
+            "position": "Penyerang"
+          },
+          {
+            "name": "ELVATEEH VARESIA AKHADA",
+            "jersey_number": 86,
+            "position": "Penyerang",
+            "substitution_minutes": [
+              58
+            ]
+          }
+        ],
+        "substitutes": [
+          {
+            "name": "TEGAR ADITYA",
+            "jersey_number": 21,
+            "position": null
+          },
+          {
+            "name": "AIDUN SASTRA UTAMI",
+            "jersey_number": 8,
+            "position": null
+          },
+          {
+            "name": "LORENZO GOMES DE OLIVIERA",
+            "jersey_number": 12,
+            "position": null,
+            "substitution_minutes": [
+              88
+            ]
+          },
+          {
+            "name": "MUH TIRTO WICAKSONO",
+            "jersey_number": 24,
+            "position": null
+          },
+          {
+            "name": "SAIFUL ARIFIN",
+            "jersey_number": 25,
+            "position": null,
+            "substitution_minutes": [
+              58
+            ]
+          },
+          {
+            "name": "TSABITAH ZHAFIR ANAFI",
+            "jersey_number": 35,
+            "position": null,
+            "substitution_minutes": [
+              45
+            ],
+            "cards": [
+              "yellow",
+              "yellow",
+              "red"
+            ]
+          },
+          {
+            "name": "CHOLIS BIMA SATRIA NATANEGARA",
+            "jersey_number": 66,
+            "position": null,
+            "substitution_minutes": [
+              77
+            ]
+          },
+          {
+            "name": "AHMAD RIFAL",
+            "jersey_number": 87,
+            "position": null
+          },
+          {
+            "name": "RAKHA ZULHILMI FASYIR",
+            "jersey_number": 98,
+            "position": null
+          },
+          {
+            "name": "MUHAMMAD PUTRA AGUNG",
+            "jersey_number": 99,
+            "position": null,
+            "substitution_minutes": [
+              58
+            ]
+          }
+        ],
+        "coach": "SUSANTO"
+      },
+      "away_team": {
+        "starting_xi": [
+          {
+            "name": "DIAZ",
+            "jersey_number": 20,
+            "position": "Penjaga Gawang"
+          },
+          {
+            "name": "SHEVANTON",
+            "jersey_number": 6,
+            "position": "Belakang"
+          },
+          {
+            "name": "IQBAL",
+            "jersey_number": 10,
+            "position": "Penyerang"
+          },
+          {
+            "name": "FUAD",
+            "jersey_number": 12,
+            "position": "Belakang",
+            "substitution_minutes": [
+              86
+            ]
+          },
+          {
+            "name": "RANGGA",
+            "jersey_number": 13,
+            "position": "Belakang"
+          },
+          {
+            "name": "BASHAM",
+            "jersey_number": 21,
+            "position": "Gelandang",
+            "substitution_minutes": [
+              45
+            ]
+          },
+          {
+            "name": "DIOS D. A",
+            "jersey_number": 23,
+            "position": "Gelandang",
+            "cards": [
+              "yellow"
+            ]
+          },
+          {
+            "name": "RIO VALENTINO",
+            "jersey_number": 26,
+            "position": "Belakang",
+            "captain": true
+          },
+          {
+            "name": "ROMEO",
+            "jersey_number": 27,
+            "position": "Penyerang",
+            "substitution_minutes": [
+              72
+            ]
+          },
+          {
+            "name": "ADI PURNAMA",
+            "jersey_number": 58,
+            "position": "Gelandang"
+          },
+          {
+            "name": "AMIR HAMZAH",
+            "jersey_number": 67,
+            "position": "Penyerang"
+          }
+        ],
+        "substitutes": [
+          {
+            "name": "FAHAD",
+            "jersey_number": 59,
+            "position": null
+          },
+          {
+            "name": "RIFALDI",
+            "jersey_number": 11,
+            "position": null
+          },
+          {
+            "name": "IRFANA",
+            "jersey_number": 16,
+            "position": null,
+            "substitution_minutes": [
+              45
+            ]
+          },
+          {
+            "name": "JV. FOTANABA",
+            "jersey_number": 17,
+            "position": null,
+            "substitution_minutes": [
+              72
+            ]
+          },
+          {
+            "name": "AARON Y",
+            "jersey_number": 25,
+            "position": null,
+            "substitution_minutes": [
+              61
+            ]
+          },
+          {
+            "name": "J LATUCONSINA",
+            "jersey_number": 29,
+            "position": null
+          },
+          {
+            "name": "KAFKA",
+            "jersey_number": 34,
+            "position": null,
+            "substitution_minutes": [
+              86
+            ]
+          },
+          {
+            "name": "SYARFUL",
+            "jersey_number": 49,
+            "position": null
+          },
+          {
+            "name": "JOJO",
+            "jersey_number": 76,
+            "position": null
+          },
+          {
+            "name": "PUTRA CHANIAGO",
+            "jersey_number": 77,
+            "position": null,
+            "substitution_minutes": [
+              86
+            ]
+          }
+        ],
+        "coach": "I Putu Gede Swi Santoso"
+      }
+    },
+    "events": [
+      {
+        "minute": "37'",
+        "player": "ROMEO",
+        "type": "goal",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "39'",
+        "player": "DIOS D. A (OG)",
+        "type": "goal",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "45+2'",
+        "player": "ANTONI PUTRO NUGROHO",
+        "type": "goal",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "HT",
+        "player": "BASHAM -> IRFANA",
+        "type": "substitution",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "HT",
+        "player": "MUH ARSIL ANAS -> TSABITAH ZHAFIR ANAFI",
+        "type": "substitution",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "48'",
+        "player": "MUHAMMAD IQBAL DALIMUNTHE",
+        "type": "yellow_card",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "58'",
+        "player": "WIGANDA PRADIKA -> SAIFUL ARIFIN",
+        "type": "substitution",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "58'(1)",
+        "player": "ELVATEEH VARESIA AKHADA -> MUHAMMAD PUTRA AGUNG",
+        "type": "substitution",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "61'",
+        "player": "SHEVANTON -> AARON Y",
+        "type": "substitution",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "62'",
+        "player": "DIOS D. A",
+        "type": "yellow_card",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "72'",
+        "player": "ROMEO -> JV. FOTANABA",
+        "type": "substitution",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "76'",
+        "player": "TSABITAH ZHAFIR ANAFI",
+        "type": "yellow_card",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "77'",
+        "player": "MUHAMMAD IQBAL DALIMUNTHE",
+        "type": "yellow_card",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "77'",
+        "player": "MUHAMMAD IQBAL DALIMUNTHE -> CHOLIS BIMA SATRIA NATANEGARA",
+        "type": "substitution",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "86'",
+        "player": "TSABITAH ZHAFIR ANAFI",
+        "type": "yellow_card",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "86'",
+        "player": "TSABITAH ZHAFIR ANAFI",
+        "type": "red_card",
+        "team": "PERSIBA BANTUL"
+      },
+      {
+        "minute": "86'",
+        "player": "FUAD -> KAFKA",
+        "type": "substitution",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "86'(1)",
+        "player": "RIO VALENTINO -> PUTRA CHANIAGO",
+        "type": "substitution",
+        "team": "PERSIBO BOJONEGORO"
+      },
+      {
+        "minute": "88'",
+        "player": "MUHAMMAD AULIA WIRAWAN -> LORENZO GOMES DE OLIVIERA",
+        "type": "substitution",
+        "team": "PERSIBA BANTUL"
+      }
+    ],
+    "statistics": {},
+    "officials": {
+      "referee": "SYAMSUL HADI",
+      "assistant_referee_1": "M. IRFAN SOLEMAN",
+      "assistant_referee_2": "RAHMAT MAS'UD",
+      "fourth_official": "HELMI SUHENDRA",
+      "match_commissioner": "BAKHTIAR NAJAHI MAJID",
+      "referee_assessor": "IRPAN SYAM"
+    },
+    "kickoff_time": "15:30",
+    "base_team": "PERSIBO Bojonegoro"
   }
 ]

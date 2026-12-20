@@ -321,23 +321,23 @@ Hasil akhir: Putra Sang Fajar 1-0 Persibo. Gol KOMAR menit 50. Persibo belum men
 
 ---
 
-## 19. Poster klasemen Grup B (`klasemen-grup-b.png`)
+## 19. Poster klasemen Grup B (`klasemen-grup-b.png`) — perbarui tiap matchday
 
-Gresik United makin jauh di puncak Grup B. 19 poin dari 9 laga, belum pernah kalah: lima menang, empat seri.
+Per 20 Desember, sepuluh laga Grup B sudah lewat. Gresik United masih tak terkalahkan di puncak dengan 22 poin: enam menang, empat seri.
 
-Putra Sang Fajar tetap di peringkat 2 dengan 16 poin setelah kalah 1-2 dari Persibo di Bojonegoro, 17 Desember. Persika di peringkat 3 dengan 15 poin.
+Persika naik ke peringkat 2 dengan 16 poin setelah seri di Ngawi. Putra Sang Fajar turun ke peringkat 3, juga 16 poin, kalah selisih gol setelah tumbang di Bantul.
 
-Persibo naik ke peringkat 4 dengan 12 poin, lewat Persiba Bantul yang tertahan di 11 poin. Sembilan laga: tiga menang, tiga seri, tiga kalah, selisih gol nol.
+Persiba Bantul naik ke peringkat 4 dengan 14 poin usai menang 2-1 atas Persibo. Persibo turun ke peringkat 5 dengan 12 poin, sama poin dengan Persinga di peringkat 6 tapi kalah selisih gol.
 
-Persinga naik ke peringkat 6 dengan 9 poin, lewat Persibangga yang tetap 8 poin. Persipa paling bawah dengan 4 poin setelah potongan poin.
+Persibangga 9 poin. Persipa paling bawah dengan 4 poin setelah potongan poin.
 
-Berikutnya Persibo tandang ke Persiba Bantul, Minggu 20 Desember, kick-off 15.30 WIB. Klasemen lengkap tiap hari di persibo.com.
+Berikutnya Persibo menjamu Persinga Ngawi, 6 Januari, di Stadion Letjen H. Soedirman. Klasemen lengkap tiap hari di persibo.com.
 
 #Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara
 
 ### Versi pendek (story / X)
 
-Gresik United memuncaki Grup B dengan 19 poin dari 9 laga, belum pernah kalah. Persibo naik ke peringkat 4 dengan 12 poin setelah menang 2-1 atas Putra Sang Fajar. Berikutnya tandang ke Persiba Bantul, 20 Desember. persibo.com
+Klasemen Grup B per 20 Desember: Gresik United 22 poin di puncak. Persibo peringkat 5 dengan 12 poin setelah kalah 1-2 di Bantul. Berikutnya Persinga Ngawi, 6 Januari. persibo.com
 
 ---
 
@@ -624,6 +624,24 @@ Angka pertandingan: AiScore, dibandingkan dengan match report iLeague. Skor dan 
 ### Versi pendek (story / X)
 
 Persibo 2-1 Putra Sang Fajar. Serangan 127-92, berbahaya 110-49, penguasaan bola 64-36, total tembakan 21-10. Angka: AiScore & match report iLeague. persibo.com
+
+---
+
+## 36. Poster hasil tandang vs Persiba Bantul (`hasil-persiba-tandang.png`)
+
+Persiba Bantul 2-1 Persibo.
+
+Romeo membuka skor menit 37. Gol bunuh diri Dios D. A menit 39 menyamakan, lalu Antoni Putro Nugroho membuat tuan rumah unggul menit 45+2 sebelum turun minum. Persibo tidak bisa membalas di babak kedua.
+
+Tsabitah ZHAFIR Anafi keluar lapangan menit 86 setelah kartu kuning kedua. Poin tetap 12, peringkat 5 Grup B, sepuluh laga: tiga menang, tiga seri, empat kalah.
+
+Berikutnya Persibo menjamu Persinga Ngawi, 6 Januari, di Stadion Letjen H. Soedirman. Susunan, jalannya laga, dan klasemen lengkap ada di persibo.com.
+
+#Persibo #PersiboBojonegoro #LaskarAnglingDharma #Bojonegoro #LigaNusantara #PersibaBantul
+
+### Versi pendek (story / X)
+
+Hasil akhir: Persiba Bantul 2-1 Persibo. Romeo menit 37, Dios D. A (OG) menit 39, Antoni Putro Nugroho menit 45+2. persibo.com
 
 ---
 

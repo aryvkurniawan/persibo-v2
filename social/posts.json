@@ -470,6 +470,22 @@
     ]
   },
   {
+    "out": "hasil-persiba-tandang",
+    "mode": "hasil",
+    "date": "20 Desember 2026",
+    "home": "PERSIBA BANTUL",
+    "away": "PERSIBO Bojonegoro",
+    "venue": "SULTAN AGUNG",
+    "md": 10,
+    "hs": "2",
+    "as": "1",
+    "scorers": [
+      { "minute": "37'", "player": "ROMEO", "team": "Persibo" },
+      { "minute": "39'", "player": "DIOS D. A (OG)", "team": "Persiba Bantul" },
+      { "minute": "45+2'", "player": "ANTONI PUTRO NUGROHO", "team": "Persiba Bantul" }
+    ]
+  },
+  {
     "out": "stats-persipa",
     "mode": "stats",
     "date": "13 November 2026",

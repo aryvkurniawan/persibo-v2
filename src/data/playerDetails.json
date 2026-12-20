@@ -184,7 +184,7 @@
     "country": "Indonesia",
     "photo_url": "https://assets.ligaindonesiabaru.com/assets/img/clubs-logos/29.png",
     "statistics": {
-      "appearances": 9,
+      "appearances": 10,
       "goals": 0,
       "yellow_cards": 1,
       "red_cards": 0
@@ -205,7 +205,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "9",
+        "appearances": "10",
         "goals": "0",
         "saves": "",
         "cards": "1/0",
@@ -1041,7 +1041,7 @@
     "country": "Indonesia",
     "photo_url": "https://assets.ligaindonesiabaru.com/assets/img/clubs-logos/29.png",
     "statistics": {
-      "appearances": 9,
+      "appearances": 10,
       "goals": 0,
       "yellow_cards": 1,
       "red_cards": 0
@@ -1062,7 +1062,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "9",
+        "appearances": "10",
         "goals": "0",
         "saves": "",
         "cards": "1/0",
@@ -4823,7 +4823,7 @@
     "jersey_number": "67",
     "photo_url": "/img/players/amir-hamzah.jpg",
     "statistics": {
-      "appearances": 1,
+      "appearances": 2,
       "goals": 1,
       "yellow_cards": 0,
       "red_cards": 0
@@ -4844,7 +4844,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "1",
+        "appearances": "2",
         "goals": "1",
         "saves": "",
         "cards": "/",
@@ -5303,7 +5303,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/iqbal.jpg",
     "statistics": {
-      "appearances": 8,
+      "appearances": 9,
       "goals": 3,
       "yellow_cards": 0,
       "red_cards": 0
@@ -5314,7 +5314,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "8",
+        "appearances": "9",
         "goals": "3",
         "saves": "",
         "cards": "/",
@@ -5475,7 +5475,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/fuad.jpg",
     "statistics": {
-      "appearances": 2,
+      "appearances": 3,
       "goals": 0,
       "yellow_cards": 0,
       "red_cards": 0
@@ -5486,7 +5486,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "2",
+        "appearances": "3",
         "goals": "0",
         "saves": "",
         "cards": "/",
@@ -5506,7 +5506,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/rangga.jpg",
     "statistics": {
-      "appearances": 9,
+      "appearances": 10,
       "goals": 0,
       "yellow_cards": 1,
       "red_cards": 0
@@ -5517,7 +5517,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "9",
+        "appearances": "10",
         "goals": "0",
         "saves": "",
         "cards": "1/0",
@@ -5770,7 +5770,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/diaz.jpg",
     "statistics": {
-      "appearances": 5,
+      "appearances": 6,
       "goals": 0,
       "yellow_cards": 0,
       "red_cards": 0
@@ -5781,7 +5781,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "5",
+        "appearances": "6",
         "goals": "0",
         "saves": "",
         "cards": "/",
@@ -5831,9 +5831,9 @@
     "country": "Indonesia",
     "photo_url": "/img/players/dios-d-a.jpg",
     "statistics": {
-      "appearances": 5,
+      "appearances": 6,
       "goals": 0,
-      "yellow_cards": 0,
+      "yellow_cards": 1,
       "red_cards": 0
     },
     "club_history": [
@@ -5842,10 +5842,10 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "5",
+        "appearances": "6",
         "goals": "0",
         "saves": "",
-        "cards": "/",
+        "cards": "1/0",
         "source": "derived:matchDetails"
       }
     ],
@@ -5862,7 +5862,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/aaron-y.jpg",
     "statistics": {
-      "appearances": 6,
+      "appearances": 7,
       "goals": 0,
       "yellow_cards": 0,
       "red_cards": 0
@@ -5873,7 +5873,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "6",
+        "appearances": "7",
         "goals": "0",
         "saves": "",
         "cards": "/",
@@ -5923,8 +5923,8 @@
     "country": "Indonesia",
     "photo_url": "/img/players/romeo.jpg",
     "statistics": {
-      "appearances": 9,
-      "goals": 1,
+      "appearances": 10,
+      "goals": 2,
       "yellow_cards": 1,
       "red_cards": 0
     },
@@ -5934,8 +5934,8 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "9",
-        "goals": "1",
+        "appearances": "10",
+        "goals": "2",
         "saves": "",
         "cards": "1/0",
         "source": "derived:matchDetails"
@@ -6186,7 +6186,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/kafka.jpg",
     "statistics": {
-      "appearances": 3,
+      "appearances": 4,
       "goals": 0,
       "yellow_cards": 1,
       "red_cards": 0
@@ -6197,7 +6197,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "3",
+        "appearances": "4",
         "goals": "0",
         "saves": "",
         "cards": "1/0",
@@ -6389,7 +6389,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/adi-purnama.jpg",
     "statistics": {
-      "appearances": 5,
+      "appearances": 6,
       "goals": 0,
       "yellow_cards": 3,
       "red_cards": 1
@@ -6400,7 +6400,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "5",
+        "appearances": "6",
         "goals": "0",
         "saves": "",
         "cards": "3/1",
@@ -6551,7 +6551,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/putra-chaniago.jpg",
     "statistics": {
-      "appearances": 7,
+      "appearances": 8,
       "goals": 0,
       "yellow_cards": 1,
       "red_cards": 0
@@ -6562,7 +6562,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "7",
+        "appearances": "8",
         "goals": "0",
         "saves": "",
         "cards": "1/0",
@@ -6682,7 +6682,7 @@
     "country": "Indonesia",
     "photo_url": "/img/players/jv-fotanaba.jpg",
     "statistics": {
-      "appearances": 1,
+      "appearances": 2,
       "goals": 0,
       "yellow_cards": 0,
       "red_cards": 0
@@ -6693,7 +6693,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "1",
+        "appearances": "2",
         "goals": "0",
         "saves": "",
         "cards": "/",
@@ -6809,12 +6809,12 @@
     "detail_url": "https://www.ileague.id/clubs/singleplayer/liga_nusantara_2026-27/qa'qa_zaky_basham?token=UDAzMDI3MjMy",
     "scraped_at": "2026-12-16T17:23:54.504520+07:00",
     "club": "PERSIBO BOJONEGORO",
-    "position": "",
+    "position": "TENGAH",
     "age": "21",
     "country": "Indonesia",
     "photo_url": "/img/players/basham.jpg",
     "statistics": {
-      "appearances": 1,
+      "appearances": 2,
       "goals": 0,
       "yellow_cards": 0,
       "red_cards": 0
@@ -6825,7 +6825,7 @@
         "year": "2026",
         "klub_url": "https://www.ileague.id",
         "club": "PERSIBO BOJONEGORO",
-        "appearances": "1",
+        "appearances": "2",
         "goals": "0",
         "saves": "",
         "cards": "/",
